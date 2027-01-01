@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darul Uloom Al-Islaamiyah Chamazi Vigoa — Mfumo wa Usimamizi 2027</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            navy: { 950: '#061224', 900: '#0B1F3A', 800: '#0F294A', 700: '#1D4173' },
+            gold: { 600: '#B58E1F', 500: '#F4B400', 400: '#FFD147', 100: '#FDF8E6' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background-color: #F4F6FA; color: #0B1F3A; }
+    .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+    .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(11, 31, 58, 0.22); border-radius: 9999px; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; }
+      #receipt-printable { box-shadow: none !important; border: 1px solid #0B1F3A !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast / Message Box (no alert/confirm) -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-2 max-w-sm w-full px-3 sm:px-0 pointer-events-none no-print"></div>
+
+  <!-- Top Brand & Security Bar -->
+  <header class="bg-navy-900 text-white border-b-4 border-gold-500 sticky top-0 z-40 no-print">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Official Logo + Madrasat Title -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div id="header-logo-wrap" class="w-12 h-12 rounded-full bg-navy-800 border-2 border-gold-400 flex items-center justify-center shrink-0 overflow-hidden shadow-md" title="Nembo ya Darul Uloom Al-Islaamiyah">
+          <img id="header-logo-img" src="darul uloom logo png.jpg" alt="Nembo ya Darul Uloom" class="w-full h-full object-cover" onerror="this.classList.add('hidden'); document.getElementById('header-logo-fallback').classList.remove('hidden');" />
+          <span id="header-logo-fallback" class="hidden text-gold-400 font-extrabold text-xs">DU</span>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-white truncate">
+              DARUL ULOOM AL-ISLAAMIYAH
+            </h1>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-gold-500/20 text-gold-400 border border-gold-400/40">
+              MWAKA 2027
+            </span>
+          </div>
+          <p id="header-subtitle" class="text-[11px] text-slate-300 truncate">
+            Chamazi Vigoa, Dar es Salaam • Mkuu: Ustadh Ahmad • Simu: +255718082460 • darululoomalislaamiya@gmail.com
+          </p>
+        </div>
+      </div>
+
+      <!-- Global Search + Role / Auth Controls -->
+      <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+        <div class="relative flex-1 sm:w-64">
+          <input id="global-search" type="search" placeholder="Tafuta jina, DU-2027, darasa..."
+            class="w-full rounded-lg bg-navy-800/90 border border-navy-700 text-sm text-white placeholder-slate-400 pl-9 pr-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold-400" />
+          <svg class="w-4 h-4 text-gold-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+          </svg>
+        </div>
+
+        <div id="session-badge" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800 border border-gold-500/40 text-xs">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span id="session-role-label" class="font-semibold text-gold-400">Msimamizi</span>
+        </div>
+
+        <button id="btn-switch-role" class="px-3 py-2 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs sm:text-sm transition cursor-pointer shrink-0">
+          Badili Akaunti
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav id="desktop-nav" class="bg-navy-950/70 border-t border-navy-800 hidden md:block">
+      <div id="desktop-nav-list" class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-1 overflow-x-auto scrollbar-thin py-1.5"></div>
+    </nav>
+  </header>
+
+  <!-- Official Logo Notice Banner -->
+  <div class="bg-gold-100 border-b border-gold-500/40 text-navy-900 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-navy-900 text-gold-400 font-bold text-[10px]">✓</span>
+        <span>
+          <strong>Darul Uloom Al-Islaamiyah Chamazi Vigoa</strong> — Mkuu: <strong id="banner-headteacher">Ustadh Ahmad</strong> • Simu: <strong id="banner-phone">+255718082460</strong> • Email: <strong id="banner-email">darululoomalislaamiya@gmail.com</strong>.
+        </span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btn-export-json" class="px-2.5 py-1 rounded bg-navy-900 text-gold-400 font-semibold hover:bg-navy-800 cursor-pointer">Export JSON</button>
+        <label class="px-2.5 py-1 rounded bg-white border border-navy-900/20 text-navy-900 font-semibold hover:bg-slate-100 cursor-pointer">
+          Import JSON
+          <input id="input-import-json" type="file" accept="application/json" class="hidden" />
+        </label>
+        <button id="btn-reset-demo" class="px-2.5 py-1 rounded bg-white border border-navy-900/20 text-navy-900 font-semibold hover:bg-slate-100 cursor-pointer">Rejesha Data 2027</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 pb-24 md:pb-10">
+    <!-- Global Search Results Drawer/Card (shown when searching) -->
+    <section id="search-results-panel" class="hidden mb-6 bg-white rounded-2xl border-2 border-gold-500 shadow-md p-4">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-bold text-navy-900 text-sm sm:text-base">Matokeo ya Utafutaji (<span id="search-count">0</span>)</h2>
+        <button id="btn-clear-search" class="text-xs font-semibold text-navy-700 hover:underline cursor-pointer">Funga</button>
+      </div>
+      <div id="search-results-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+    </section>
+
+    <!-- Dynamic View Container -->
+    <div id="view-container"></div>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav id="mobile-nav" class="md:hidden fixed bottom-0 inset-x-0 bg-navy-900 border-t-2 border-gold-500 text-white z-40 no-print">
+    <div id="mobile-nav-list" class="grid grid-cols-5 text-[10px]"></div>
+  </nav>
+
+  <!-- Login / Role Switching & Parent Self-Registration Modal -->
+  <div id="auth-modal" class="fixed inset-0 z-50 bg-navy-950/75 backdrop-blur-xs hidden items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl border-2 border-gold-500 overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="bg-navy-900 text-white px-5 py-4 flex items-center justify-between border-b-2 border-gold-500">
+        <div>
+          <h3 class="font-extrabold text-base">Ingia / Jisajili — Mfumo 2027</h3>
+          <p class="text-xs text-slate-300">Darul Uloom Al-Islaamiyah Chamazi Vigoa</p>
+        </div>
+        <button id="close-auth-modal" class="text-gold-400 hover:text-white font-bold text-xl leading-none cursor-pointer">&times;</button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-5">
+        <div class="grid grid-cols-3 gap-2 bg-slate-100 p-1 rounded-xl text-xs font-bold">
+          <button data-auth-tab="admin" class="auth-tab py-2 rounded-lg bg-navy-900 text-gold-400 cursor-pointer">Msimamizi / Mwalimu</button>
+          <button data-auth-tab="parent" class="auth-tab py-2 rounded-lg text-navy-900 cursor-pointer">Akaunti ya Mzazi</button>
+          <button data-auth-tab="signup" class="auth-tab py-2 rounded-lg text-navy-900 cursor-pointer">Jisajili (Link)</button>
+        </div>
+
+        <!-- Admin Login -->
+        <form id="form-admin-login" class="auth-panel space-y-3">
+          <div class="p-3 rounded-xl bg-gold-100 border border-gold-500/40 text-xs text-navy-900">
+            <strong>PIN ya Majaribio (2027):</strong> <code class="font-bold">2027</code> (Mwalimu Mkuu: Ustadh Ahmad)
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-navy-900 mb-1">Jina la Mtumiaji</label>
+            <input type="text" id="admin-user" value="Ustadh Ahmad (Mwalimu Mkuu)" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-navy-900 mb-1">Namba ya Siri (PIN)</label>
+            <input type="password" id="admin-pin" value="2027" maxlength="6" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-gold-400 font-bold text-sm cursor-pointer">
+            Ingia Kama Msimamizi / Mwalimu
+          </button>
+        </form>
+
+        <!-- Parent Login -->
+        <form id="form-parent-login" class="auth-panel hidden space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-navy-900 mb-1">Chagua Akaunti ya Mzazi Iliyosajiliwa</label>
+            <select id="parent-account-select" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"></select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-navy-900 mb-1">Namba ya Siri (PIN ya Mzazi)</label>
+            <input type="password" id="parent-pin-input" placeholder="Mfano: 1234" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm cursor-pointer">
+            Ingia Kwenye Ukurasa wa Mzazi
+          </button>
+        </form>
+
+        <!-- Parent Self-Registration via Invite Link -->
+        <form id="form-parent-signup" class="auth-panel hidden space-y-3">
+          <div class="p-3 rounded-xl bg-navy-900 text-white text-xs space-y-1">
+            <p class="font-bold text-gold-400">Kiungo Maalum cha Wazazi (2027)</p>
+            <p class="text-slate-300">Mzazi anajifungulia akaunti kwa kutumia Namba ya Usajili ya mtoto wake (mf. <code>DU-2027-001</code>).</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Jina Kamili la Mzazi</label>
+              <input type="text" id="signup-parent-name" placeholder="Mfano: Mama Amina Bakari" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Namba ya Simu</label>
+              <input type="tel" id="signup-parent-phone" placeholder="0712 000 000" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Namba ya Usajili ya Mtoto</label>
+              <input type="text" id="signup-student-reg" placeholder="DU-2027-001" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm uppercase" required />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Tengeneza PIN (tarakimu 4)</label>
+              <input type="password" id="signup-parent-pin" placeholder="1234" maxlength="6" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+            </div>
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-gold-400 font-bold text-sm cursor-pointer">
+            Kamilisha Usajili wa Mzazi & Unganisha Mtoto
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Reader Modal -->
+  <div id="reader-modal" class="fixed inset-0 z-50 bg-navy-950/75 hidden items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border-2 border-navy-900 overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="bg-navy-900 text-white px-5 py-4 flex items-center justify-between border-b-2 border-gold-500">
+        <div>
+          <h3 id="reader-title" class="font-extrabold text-base text-gold-400">Kitabu</h3>
+          <p id="reader-meta" class="text-xs text-slate-300"></p>
+        </div>
+        <button id="close-reader-modal" class="text-gold-400 hover:text-white text-2xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <div id="reader-body" class="p-5 overflow-y-auto space-y-4 text-sm leading-relaxed text-slate-800"></div>
+    </div>
+  </div>
+
+  <!-- Quarterly Fee Payment Receipt Modal (Risiti ya Malipo) -->
+  <div id="receipt-modal" class="fixed inset-0 z-50 bg-navy-950/75 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border-2 border-gold-500 overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="bg-navy-900 text-white px-5 py-3.5 flex items-center justify-between no-print">
+        <span class="font-bold text-sm text-gold-400">Risiti Rasmi ya Ada (2027)</span>
+        <button id="close-receipt-modal" class="text-gold-400 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <div id="receipt-printable" class="p-6 overflow-y-auto space-y-4 text-sm"></div>
+      <div class="px-5 py-3.5 bg-slate-50 border-t flex flex-wrap items-center justify-between gap-2 no-print">
+        <button id="btn-copy-receipt" class="px-3 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs hover:bg-navy-800 cursor-pointer">Nakili Ujumbe wa WhatsApp</button>
+        <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-gold-500 text-navy-950 font-extrabold text-xs hover:bg-gold-400 cursor-pointer">Chapisha / PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * MFUMO WA USIMAMIZI WA MADRASAT 2027
+     * Darul Uloom Al-Islaamiyah Chamazi Vigoa, Dar es Salaam
+     * Hifadhi ya ndani (localStorage) + Usalama wa msingi (PIN, Audit Log, Role Access)
+     */
+    const STORAGE_KEY = 'DU_MADRASAT_2027_V1';
+    const DEFAULT_SATURDAY = '2027-01-02';
+    const QUARTERLY_FEE_TZS = 15000; // Miezi 3 = TZS 15,000
+    const MONTHLY_FEE_TZS = 5000;    // Mwezi 1 = TZS 5,000
+
+    const SEED_DATA = {
+      settings: {
+        madrasatName: 'DARUL ULOOM AL-ISLAAMIYAH CHAMAZI VIGOA',
+        headTeacher: 'Ustadh Ahmad',
+        phone: '+255718082460',
+        email: 'darululoomalislaamiya@gmail.com',
+        logoDataUrl: ''
+      },
+      session: { role: 'admin', userName: 'Ustadh Ahmad (Mwalimu Mkuu)', parentId: null },
+      activeTab: 'dashboard',
+      selectedDate: '2027-01-02',
+      selectedSaturday: DEFAULT_SATURDAY,
+      students: [
+        { id: 's1', regNo: 'DU-2027-001', name: 'SAAD NASRI PETER', className: 'Darasa la 1 (Qaida)', parentName: 'Nasri Peter', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's2', regNo: 'DU-2027-002', name: 'FAYSAL SULTAN MBWANA', className: 'Darasa la 1 (Qaida)', parentName: 'Sultan Mbwana', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's3', regNo: 'DU-2027-003', name: 'RIDHWAN HASSAN SAID', className: 'Darasa la 1 (Qaida)', parentName: 'Hassan Said', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's4', regNo: 'DU-2027-004', name: 'SEIF KHAMISI MBARUKU', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Mbaruku', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's5', regNo: 'DU-2027-005', name: 'HIMIDI KHAMISI MBARUKU', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Mbaruku', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's6', regNo: 'DU-2027-006', name: 'FAHIM KHAMISI MBWANA', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Mbwana', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's7', regNo: 'DU-2027-007', name: 'RAHIMA MOHAMMED', className: 'Darasa la 1 (Qaida)', parentName: 'Mohammed', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's8', regNo: 'DU-2027-008', name: 'RAHMA MOHAMMED', className: 'Darasa la 1 (Qaida)', parentName: 'Mohammed', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's9', regNo: 'DU-2027-009', name: 'JUMA RAMADHANI', className: 'Darasa la 1 (Qaida)', parentName: 'Ramadhani', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's10', regNo: 'DU-2027-010', name: 'MUSLIM MOHAMED NASSORO', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Nassoro', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's11', regNo: 'DU-2027-011', name: 'SHAYMAA HAMADI', className: 'Darasa la 1 (Qaida)', parentName: 'Hamadi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's12', regNo: 'DU-2027-012', name: 'NASRA SHOMARY DIWAMBA', className: 'Darasa la 1 (Qaida)', parentName: 'Shomary Diwamba', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's13', regNo: 'DU-2027-013', name: 'NEEMA SAFARI GELVAS', className: 'Darasa la 1 (Qaida)', parentName: 'Safari Gelvas', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's14', regNo: 'DU-2027-014', name: 'FARHINI IBRAHIM KHALFAN', className: 'Darasa la 1 (Qaida)', parentName: 'Ibrahim Khalfan', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's15', regNo: 'DU-2027-015', name: 'AMINA MRISHO', className: 'Darasa la 1 (Qaida)', parentName: 'Mrisho', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's16', regNo: 'DU-2027-016', name: 'DHULHIJA FADHILI', className: 'Darasa la 1 (Qaida)', parentName: 'Fadhili', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's17', regNo: 'DU-2027-017', name: 'JASMINI ABASI', className: 'Darasa la 1 (Qaida)', parentName: 'Abasi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's18', regNo: 'DU-2027-018', name: 'RUKAIYA ILMI', className: 'Darasa la 1 (Qaida)', parentName: 'Ilmi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's19', regNo: 'DU-2027-019', name: 'AMINA ZUBERY', className: 'Darasa la 1 (Qaida)', parentName: 'Zubery', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's20', regNo: 'DU-2027-020', name: 'DEYLA YASINI', className: 'Darasa la 1 (Qaida)', parentName: 'Yasini', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's21', regNo: 'DU-2027-021', name: 'MOHAMED ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's22', regNo: 'DU-2027-022', name: 'SHARIMU KHALIDI', className: 'Darasa la 1 (Qaida)', parentName: 'Khalidi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's23', regNo: 'DU-2027-023', name: 'BARAKATI MUBARAKA', className: 'Darasa la 1 (Qaida)', parentName: 'Mubaraka', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's24', regNo: 'DU-2027-024', name: 'ABDUL RAZAQ ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's25', regNo: 'DU-2027-025', name: 'SIMIA HAFIDHI', className: 'Darasa la 1 (Qaida)', parentName: 'Hafidhi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's26', regNo: 'DU-2027-026', name: 'SAHIMU HAFIDHI', className: 'Darasa la 1 (Qaida)', parentName: 'Hafidhi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's27', regNo: 'DU-2027-027', name: 'HAWA KALAINI JUMBE', className: 'Darasa la 1 (Qaida)', parentName: 'Kalaini Jumbe', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's28', regNo: 'DU-2027-028', name: 'MUNDHIR OMARY', className: 'Darasa la 1 (Qaida)', parentName: 'Omary', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's29', regNo: 'DU-2027-029', name: 'ZAYNABU HAMADI KOMBO', className: 'Darasa la 1 (Qaida)', parentName: 'Hamadi Kombo', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's30', regNo: 'DU-2027-030', name: 'KHAIRAT MOHAMED ABAS', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Abas', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's31', regNo: 'DU-2027-031', name: 'NOURAT FADHILI SIMBA', className: 'Darasa la 1 (Qaida)', parentName: 'Fadhili Simba', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's32', regNo: 'DU-2027-032', name: 'NAHYA MOHAMEDI', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamedi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's33', regNo: 'DU-2027-033', name: 'HAJRA SOUDI MASESA', className: 'Darasa la 1 (Qaida)', parentName: 'Soudi Masesa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's34', regNo: 'DU-2027-034', name: 'HAZRA SOUDI MASESA', className: 'Darasa la 1 (Qaida)', parentName: 'Soudi Masesa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's35', regNo: 'DU-2027-035', name: 'ILHAM KHAMISI MATOLA', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Matola', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's36', regNo: 'DU-2027-036', name: 'ILHAM AYOUB ABEID', className: 'Darasa la 1 (Qaida)', parentName: 'Ayoub Abeid', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's37', regNo: 'DU-2027-037', name: 'MARYAMU RAMADHANI SHIKONY', className: 'Darasa la 1 (Qaida)', parentName: 'Ramadhani Shikony', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's38', regNo: 'DU-2027-038', name: 'NASRINI MOHAMED KARUMA', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Karuma', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's39', regNo: 'DU-2027-039', name: 'FASRIYA SALUMU MGAYA', className: 'Darasa la 1 (Qaida)', parentName: 'Salumu Mgaya', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's40', regNo: 'DU-2027-040', name: 'SAMIRA DUNIA ZOMBOKO', className: 'Darasa la 1 (Qaida)', parentName: 'Dunia Zomboko', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's41', regNo: 'DU-2027-041', name: 'RAHMATI NASRI PETER', className: 'Darasa la 1 (Qaida)', parentName: 'Nasri Peter', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's42', regNo: 'DU-2027-042', name: 'ISNINA MAKALANI', className: 'Darasa la 1 (Qaida)', parentName: 'Makalani', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's43', regNo: 'DU-2027-043', name: 'ASMA MAKALANI', className: 'Darasa la 1 (Qaida)', parentName: 'Makalani', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's44', regNo: 'DU-2027-044', name: 'FARHATI IBRAHIMU KHALFAN', className: 'Darasa la 1 (Qaida)', parentName: 'Ibrahimu Khalfan', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's45', regNo: 'DU-2027-045', name: 'HALIMA KHAMISI FUNDI', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Fundi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's46', regNo: 'DU-2027-046', name: 'SUHAILA MOHAMED ABASI', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Abasi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's47', regNo: 'DU-2027-047', name: 'KAUTHAR', className: 'Darasa la 1 (Qaida)', parentName: 'Mzazi / Mlezi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's48', regNo: 'DU-2027-048', name: 'HAWLA ISSA LUKANDA', className: 'Darasa la 1 (Qaida)', parentName: 'Issa Lukanda', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's49', regNo: 'DU-2027-049', name: 'KHAIRAT MOHAMED TULI', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Tuli', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's50', regNo: 'DU-2027-050', name: 'LATTIFA JAFARI KHAMISI', className: 'Darasa la 1 (Qaida)', parentName: 'Jafari Khamisi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's51', regNo: 'DU-2027-051', name: 'ABDALLAH MOHAMED ABAS', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Abas', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's52', regNo: 'DU-2027-052', name: 'MOHAMED KARAMA ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Karama Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's53', regNo: 'DU-2027-053', name: 'RADHIA HUSSEIN KHALFAN', className: 'Darasa la 1 (Qaida)', parentName: 'Hussein Khalfan', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's54', regNo: 'DU-2027-054', name: 'IRFANI KARAMA ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Karama Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's55', regNo: 'DU-2027-055', name: 'ASHFAK KARAMA ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Karama Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's56', regNo: 'DU-2027-056', name: 'ABDULRAHMANI HAMIDU AHMAD', className: 'Darasa la 1 (Qaida)', parentName: 'Hamidu Ahmad', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's57', regNo: 'DU-2027-057', name: 'SALEHE MWINJUMA SALEHE', className: 'Darasa la 1 (Qaida)', parentName: 'Mwinjuma Salehe', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's58', regNo: 'DU-2027-058', name: 'ATHUMANI ABUU BAKARI OMARI', className: 'Darasa la 1 (Qaida)', parentName: 'Abuu Bakari Omari', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's59', regNo: 'DU-2027-059', name: 'ANGELO AMOS ALPHONS', className: 'Darasa la 1 (Qaida)', parentName: 'Amos Alphons', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's60', regNo: 'DU-2027-060', name: 'MUKHTAR MOHAMED HASSAN', className: 'Darasa la 1 (Qaida)', parentName: 'Mohamed Hassan', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's61', regNo: 'DU-2027-061', name: 'AHMED MUSSA NGARAMA', className: 'Darasa la 1 (Qaida)', parentName: 'Mussa Ngarama', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's62', regNo: 'DU-2027-062', name: 'LUCKNESS HAMIDU', className: 'Darasa la 1 (Qaida)', parentName: 'Hamidu', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's63', regNo: 'DU-2027-063', name: 'ABDUL KARIM ABUBAKAR OMARI', className: 'Darasa la 1 (Qaida)', parentName: 'Abubakar Omari', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's64', regNo: 'DU-2027-064', name: 'ALFA AMOS ALPHONS', className: 'Darasa la 1 (Qaida)', parentName: 'Amos Alphons', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's65', regNo: 'DU-2027-065', name: 'ASHRAF KHAMISI MATOLA', className: 'Darasa la 1 (Qaida)', parentName: 'Khamisi Matola', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's66', regNo: 'DU-2027-066', name: 'YUSUPH QASIMU', className: 'Darasa la 1 (Qaida)', parentName: 'Qasimu', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's67', regNo: 'DU-2027-067', name: 'SHALMINI JUMANNE SAIDI', className: 'Darasa la 1 (Qaida)', parentName: 'Jumanne Saidi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's68', regNo: 'DU-2027-068', name: 'FARHAN IBRAHIM ISSA', className: 'Darasa la 1 (Qaida)', parentName: 'Ibrahim Issa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's69', regNo: 'DU-2027-069', name: 'MASOUD ABDURAHMAN JUMA', className: 'Darasa la 1 (Qaida)', parentName: 'Abdurahman Juma', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's70', regNo: 'DU-2027-070', name: 'SAJIDI SHOMARY DIWAMBA', className: 'Darasa la 1 (Qaida)', parentName: 'Shomary Diwamba', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's71', regNo: 'DU-2027-071', name: 'BASHIRU ISSA SAID', className: 'Darasa la 1 (Qaida)', parentName: 'Issa Said', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's72', regNo: 'DU-2027-072', name: 'ISNINA MAKARANI', className: 'Darasa la 1 (Qaida)', parentName: 'Makarani', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's73', regNo: 'DU-2027-073', name: 'SAHIM HAFIDH', className: 'Darasa la 1 (Qaida)', parentName: 'Hafidh', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's74', regNo: 'DU-2027-074', name: 'ISSA RASHIDI', className: 'Darasa la 1 (Qaida)', parentName: 'Rashidi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's75', regNo: 'DU-2027-075', name: 'JUMA OMARY', className: 'Darasa la 1 (Qaida)', parentName: 'Omary', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's76', regNo: 'DU-2027-076', name: 'MOHAMMED ABDILLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Abdillah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's77', regNo: 'DU-2027-077', name: 'SAMIRI HAFIDH', className: 'Darasa la 1 (Qaida)', parentName: 'Hafidh', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's78', regNo: 'DU-2027-078', name: 'HASSAN ISSA', className: 'Darasa la 1 (Qaida)', parentName: 'Issa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's79', regNo: 'DU-2027-079', name: 'HUSSEIN ISSA', className: 'Darasa la 1 (Qaida)', parentName: 'Issa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's80', regNo: 'DU-2027-080', name: 'ASHRAFU ISMAIL', className: 'Darasa la 1 (Qaida)', parentName: 'Ismail', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's81', regNo: 'DU-2027-081', name: 'RAUHIYA ABDALLAH', className: 'Darasa la 1 (Qaida)', parentName: 'Abdallah', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's82', regNo: 'DU-2027-082', name: 'AMINA AKIDA', className: 'Darasa la 1 (Qaida)', parentName: 'Akida', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's83', regNo: 'DU-2027-083', name: 'RAHEL SULAYMAN', className: 'Darasa la 1 (Qaida)', parentName: 'Sulayman', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's84', regNo: 'DU-2027-084', name: 'LUCKNES HAMIDU', className: 'Darasa la 1 (Qaida)', parentName: 'Hamidu', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's85', regNo: 'DU-2027-085', name: 'SHAYMAA HAMAD', className: 'Darasa la 1 (Qaida)', parentName: 'Hamad', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's86', regNo: 'DU-2027-086', name: 'MUHAMMED ABBAS', className: 'Darasa la 1 (Qaida)', parentName: 'Abbas', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's87', regNo: 'DU-2027-087', name: 'NASRINI JUMA MKONGA', className: 'Darasa la 1 (Qaida)', parentName: 'Juma Mkonga', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's88', regNo: 'DU-2027-088', name: 'SHANI JUMANNE SAIDI', className: 'Darasa la 1 (Qaida)', parentName: 'Jumanne Saidi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's89', regNo: 'DU-2027-089', name: 'IKRAM HAMZA SULEIMAN', className: 'Darasa la 1 (Qaida)', parentName: 'Hamza Suleiman', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's90', regNo: 'DU-2027-090', name: 'SABRI MWINJUMA SALEHE', className: 'Darasa la 1 (Qaida)', parentName: 'Mwinjuma Salehe', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's91', regNo: 'DU-2027-091', name: 'ABDULLAH HAMIDU AHMAD', className: 'Darasa la 1 (Qaida)', parentName: 'Hamidu Ahmad', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's92', regNo: 'DU-2027-092', name: 'FAHIM ISSA SAIDI', className: 'Darasa la 1 (Qaida)', parentName: 'Issa Saidi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's93', regNo: 'DU-2027-093', name: 'YASRI JUMA MKONGA', className: 'Darasa la 1 (Qaida)', parentName: 'Juma Mkonga', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's94', regNo: 'DU-2027-094', name: 'JASIMU SHARIFU MBENA', className: 'Darasa la 1 (Qaida)', parentName: 'Sharifu Mbena', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's95', regNo: 'DU-2027-095', name: 'IKBAR SULTAN MBWANA', className: 'Darasa la 1 (Qaida)', parentName: 'Sultan Mbwana', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's96', regNo: 'DU-2027-096', name: 'NOURHAT MUHAMMED', className: 'Darasa la 1 (Qaida)', parentName: 'Muhammed', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's97', regNo: 'DU-2027-097', name: 'NAHID MUHAMMED', className: 'Darasa la 1 (Qaida)', parentName: 'Muhammed', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's98', regNo: 'DU-2027-098', name: 'ABDU RAZAQ', className: 'Darasa la 1 (Qaida)', parentName: 'Mzazi / Mlezi', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's99', regNo: 'DU-2027-099', name: 'MANSOUR ABDURAHMAN JUMA', className: 'Darasa la 1 (Qaida)', parentName: 'Abdurahman Juma', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's100', regNo: 'DU-2027-100', name: 'SAJAD IS HAQA', className: 'Darasa la 1 (Qaida)', parentName: 'Is Haqa', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's101', regNo: 'DU-2027-101', name: 'RABIA OMARY', className: 'Darasa la 1 (Qaida)', parentName: 'Omary', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's102', regNo: 'DU-2027-102', name: 'ILHAM MUSSA MGALAMA', className: 'Darasa la 1 (Qaida)', parentName: 'Mussa Mgalama', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's103', regNo: 'DU-2027-103', name: 'ASMAA MAKARANI', className: 'Darasa la 1 (Qaida)', parentName: 'Makarani', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' },
+        { id: 's104', regNo: 'DU-2027-104', name: 'SALMA OMARY', className: 'Darasa la 1 (Qaida)', parentName: 'Omary', parentPhone: '+255718082460', progress: 'Ameingizwa kwenye orodha ya 2027', status2027: 'Hai' }
+      ],
+      parentAccounts: [
+        { id: 'p1', name: 'Hassan Juma', phone: '0715 234 111', pin: '1111', studentRegNos: ['DU-2027-001'], createdAt: '2027-01-01' },
+        { id: 'p2', name: 'Salim Othman', phone: '0764 882 310', pin: '2222', studentRegNos: ['DU-2027-002'], createdAt: '2027-01-01' },
+        { id: 'p3', name: 'Mama Fatma Bakari', phone: '0655 901 422', pin: '3333', studentRegNos: ['DU-2027-003'], createdAt: '2027-01-01' }
+      ],
+      attendance: {
+        '2027-01-02': { s1: 'Yupo', s2: 'Yupo', s3: 'Ruhusa', s4: 'Amechelewa', s5: 'Yupo' }
+      },
+      saturdayFees: {
+        '2027-01-02': {
+          s1: { paid: true, paidAt: '2027-01-02 08:15', note: 'Imelipwa mapema asubuhi' },
+          s2: { paid: true, paidAt: '2027-01-02 08:40', note: 'Imethibitishwa na Mwalimu' },
+          s3: { paid: false, paidAt: null, note: 'Ana ruhusa — anakumbushwa kulipa Jumamosi ijayo' },
+          s4: { paid: false, paidAt: null, note: 'Bado haijalipwa kwa Jumamosi hii' },
+          s5: { paid: true, paidAt: '2027-01-02 09:05', note: 'Imelipwa kamili' }
+        }
+      },
+      quarterlyFees: Array.from({ length: 104 }, (_, idx) => ({
+        id: 'q' + (idx + 1),
+        receiptNo: 'RCT-2027-' + String(idx + 1).padStart(3, '0'),
+        studentId: 's' + (idx + 1),
+        quarter: 'Robo 1 (Jan–Mar 2027)',
+        months: 3,
+        expected: QUARTERLY_FEE_TZS,
+        paid: 0,
+        date: null,
+        method: '-'
+      })),
+      books: [
+        {
+          id: 'b1', title: 'Qaida Nooraniyah — Mwongozo 2027', category: 'Qaida', level: 'Darasa la 1',
+          summary: 'Msingi wa kutambua herufi za Kiarabu, harakaat, sukoon na shadda.',
+          content: 'Somo la 1: Herufi za Hijaiyah (Alif hadi Yaa).\n\nKila mwanafunzi wa Darul Uloom Al-Islaamiyah Chamazi Vigoa anapaswa kutamka herufi kwa utulivu bila kuvuta isipokuwa herufi za madda.\n\nZoezi la Nyumbani: Mzazi amsikilize mtoto akisoma safu ya kwanza mara 3 kila jioni.',
+          fileName: '', fileUrl: ''
+        },
+        {
+          id: 'b2', title: 'Adabu na Akhlaq za Mwanafunzi', category: 'Adabu na Akhlaq', level: 'Madarasa Yote',
+          summary: 'Heshima kwa wazazi, walimu, wenzake na utunzaji wa mazingira ya Madrasat.',
+          content: 'Mwanafunzi mwema huanza siku yake kwa Bismillah, kuwasalimia wazazi kwa tabasamu, na kuwahi darasani.\n\nHukumu ya Kuomba Ruhusa: Ukishindwa kufika Madrasat, mzazi atume ujumbe kupitia sehemu ya Kuombewa Ruhusa.',
+          fileName: '', fileUrl: ''
+        },
+        {
+          id: 'b3', title: 'Muhtasari wa Fiqh — Udhu na Swala', category: 'Fiqh', level: 'Darasa la 3',
+          summary: 'Nguzo na sunna za kutawadha pamoja na mpangilio sahihi wa Swala tano.',
+          content: 'Nguzo za Udhu:\n1. Nia moyoni\n2. Kuosha uso\n3. Kuosha mikono hadi viwiko\n4. Kupangusa sehemu ya kichwa\n5. Kuosha miguu hadi vifundo\n6. Mpangilio (Tartib).',
+          fileName: '', fileUrl: ''
+        },
+        {
+          id: 'b4', title: 'Kanuni za Tajweed (Juzuu Amma)', category: 'Tajweed', level: 'Darasa la 2',
+          summary: 'Idh-har, Idgham, Iqlab, Ikhfaa na Qalqalah kwa ufasaha.',
+          content: 'Qalqalah ni mwangwi mwepesi unaotokea katika herufi tano: Qaf, Taa, Baa, Jiim, Daal (ق ط ب ج د) zinapokuwa na sukoon.',
+          fileName: '', fileUrl: ''
+        }
+      ],
+      photos: [
+        { id: 'ph1', title: 'Mashindano ya Hifdh — Robo ya 1', className: 'Darasa la 2 (Juzuu Amma)', studentRegNo: 'DU-2027-002', date: '2027-01-02', caption: 'Wanafunzi wakijiandaa kwa usomaji mzuri Chamazi Vigoa.', color: '#0B1F3A', imageUrl: '' },
+        { id: 'ph2', title: 'Darasa la Qaida Asubuhi', className: 'Darasa la 1 (Qaida)', studentRegNo: 'DU-2027-001', date: '2027-01-02', caption: 'Mafunzo ya herufi za mwanzo kwa vitendo.', color: '#0F294A', imageUrl: '' },
+        { id: 'ph3', title: 'Kikao cha Adabu na Mawaidha', className: 'Darasa la 3 (Fiqh & Adabu)', studentRegNo: 'DU-2027-003', date: '2027-01-02', caption: 'Mawaidha ya malezi bora ya kiislamu kwa mwaka 2027.', color: '#1D4173', imageUrl: '' }
+      ],
+      leaveRequests: [
+        { id: 'lr1', studentId: 's3', date: '2027-01-02', reason: 'Matibabu ya hospitali asubuhi', notes: 'Mzazi ameomba ruhusa ya kipimo cha kliniki.', status: 'Imekubaliwa', createdAt: '2027-01-01 19:20' }
+      ],
+      announcements: [
+        { id: 'a1', title: 'Ufunguzi Rasmi wa Masomo 2027', pinned: true, date: '2027-01-01', body: 'Assalamu Alaikum wazazi wote wa Darul Uloom Al-Islaamiyah Chamazi Vigoa. Masomo ya mwaka 2027 yameanza rasmi. Tunaomba ushirikiano wenu katika ada za Jumamosi na ada ya robo mwaka (TZS 15,000).' },
+        { id: 'a2', title: 'Maelekezo ya Ada za Miezi Mitatu (TZS 15,000)', pinned: false, date: '2027-01-01', body: 'Ada ya mwezi ni TZS 5,000, na malipo hufanyika kwa awamu ya miezi mitatu (TZS 15,000). Risiti hutolewa mara baada ya uthibitisho.' }
+      ],
+      feedback: [
+        { id: 'fb1', parentName: 'Hassan Juma', studentRegNo: 'DU-2027-001', message: 'Asante sana Ustadh kwa kumfuatilia Amina. Tutaendelea kumsikiliza nyumbani.', date: '2027-01-02' }
+      ],
+      auditLog: [
+        { time: '2027-01-01 08:00', actor: 'Mfumo', action: 'Uanzishaji wa kumbukumbu za mwaka 2027' }
+      ]
+    };
+
+    let state = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(SEED_DATA);
+        const parsed = JSON.parse(raw);
+        return { ...structuredClone(SEED_DATA), ...parsed };
+      } catch (e) {
+        return structuredClone(SEED_DATA);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        showToast('Imeshindwa kuhifadhi kwenye kivinjari.', 'error');
+      }
+    }
+
+    function logAudit(action) {
+      const now = new Date().toISOString().slice(0, 16).replace('T', ' ');
+      state.auditLog.unshift({ time: now, actor: state.session.userName, action });
+      state.auditLog = state.auditLog.slice(0, 40);
+      saveState();
+    }
+
+    function showToast(msg, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const color = type === 'error' ? 'bg-red-700 text-white border-red-300' : 'bg-navy-900 text-white border-gold-400';
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl border-l-4 shadow-xl text-xs sm:text-sm font-medium ${color}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => el.remove(), 3500);
+    }
+
+    function formatTZS(n) {
+      return 'TZS ' + Number(n || 0).toLocaleString('en-US');
+    }
+
+    function getSaturdays2027(monthIndex) {
+      const dates = [];
+      const d = new Date(2027, monthIndex, 1);
+      while (d.getMonth() === monthIndex) {
+        if (d.getDay() === 6) {
+          const y = d.getFullYear();
+          const m = String(d.getMonth() + 1).padStart(2, '0');
+          const day = String(d.getDate()).padStart(2, '0');
+          dates.push(`${y}-${m}-${day}`);
+        }
+        d.setDate(d.getDate() + 1);
+      }
+      return dates;
+    }
+
+    const MONTHS_SW = ['Januari', 'Februari', 'Machi', 'Aprili', 'Mei', 'Juni', 'Julai', 'Agosti', 'Septemba', 'Oktoba', 'Novemba', 'Desemba'];
+
+    const ADMIN_NAV = [
+      { id: 'dashboard', label: 'Mukhtasari' },
+      { id: 'attendance', label: '1. Mahudhurio' },
+      { id: 'library', label: '2. Maktaba' },
+      { id: 'registration', label: '3. Usajili' },
+      { id: 'parents', label: '4. Wazazi' },
+      { id: 'photos', label: '5. Picha' },
+      { id: 'leave', label: '6. Ruhusa' },
+      { id: 'announcements', label: '7. Matangazo' },
+      { id: 'saturday', label: '8. Ada Jumamosi' },
+      { id: 'quarterly', label: '9. Ada Mwezi/Robo' },
+      { id: 'settings', label: '10. Mipangilio' }
+    ];
+
+    const PARENT_NAV = [
+      { id: 'parent_portal', label: 'Watoto & Madeni' },
+      { id: 'attendance', label: 'Mahudhurio' },
+      { id: 'library', label: 'Maktaba & Masomo' },
+      { id: 'photos', label: 'Picha' },
+      { id: 'leave', label: 'Omba Ruhusa' },
+      { id: 'announcements', label: 'Matangazo' }
+    ];
+
+    function getNavItems() {
+      return state.session.role === 'parent' ? PARENT_NAV : ADMIN_NAV;
+    }
+
+    function getVisibleStudents() {
+      if (state.session.role === 'admin') return state.students;
+      const parent = state.parentAccounts.find(p => p.id === state.session.parentId);
+      if (!parent) return [];
+      return state.students.filter(s => parent.studentRegNos.includes(s.regNo));
+    }
+
+    function renderNav() {
+      const items = getNavItems();
+      if (!items.some(i => i.id === state.activeTab)) {
+        state.activeTab = items[0].id;
+      }
+
+      document.getElementById('desktop-nav-list').innerHTML = items.map(item => `
+        <button data-nav="${item.id}" class="nav-btn px-3 py-2 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+          state.activeTab === item.id
+            ? 'bg-gold-500 text-navy-950'
+            : 'text-slate-200 hover:bg-navy-800 hover:text-gold-400'
+        }">${item.label}</button>
+      `).join('');
+
+      const mobileItems = items.slice(0, 5);
+      document.getElementById('mobile-nav-list').innerHTML = mobileItems.map(item => `
+        <button data-nav="${item.id}" class="nav-btn py-2.5 px-1 flex flex-col items-center justify-center gap-0.5 cursor-pointer ${
+          state.activeTab === item.id ? 'text-gold-400 bg-navy-800 font-bold' : 'text-slate-300'
+        }">
+          <span class="truncate max-w-full">${item.label.replace(/^\d+\.\s*/, '')}</span>
+        </button>
+      `).join('');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.nav;
+          saveState();
+          renderAll();
+        });
+      });
+
+      const badge = document.getElementById('session-role-label');
+      badge.textContent = state.session.role === 'parent' ? `Mzazi: ${state.session.userName}` : `Msimamizi: ${state.session.userName}`;
+
+      const settings = state.settings || SEED_DATA.settings;
+      const logoImg = document.getElementById('header-logo-img');
+      const logoFallback = document.getElementById('header-logo-fallback');
+      if (logoImg) {
+        logoImg.src = settings.logoDataUrl || 'darul uloom logo png.jpg';
+        logoImg.classList.remove('hidden');
+        if (logoFallback) logoFallback.classList.add('hidden');
+      }
+      const sub = document.getElementById('header-subtitle');
+      if (sub) sub.textContent = `Chamazi Vigoa, Dar es Salaam • Mkuu: ${settings.headTeacher} • Simu: ${settings.phone} • ${settings.email || 'darululoomalislaamiya@gmail.com'}`;
+      const bHead = document.getElementById('banner-headteacher');
+      if (bHead) bHead.textContent = settings.headTeacher;
+      const bPhone = document.getElementById('banner-phone');
+      if (bPhone) bPhone.textContent = settings.phone;
+      const bEmail = document.getElementById('banner-email');
+      if (bEmail) bEmail.textContent = settings.email || 'darululoomalislaamiya@gmail.com';
+    }
+
+    function renderDashboard() {
+      const totalStudents = state.students.length;
+      const attMap = state.attendance[state.selectedDate] || {};
+      const presentCount = Object.values(attMap).filter(v => v === 'Yupo' || v === 'Amechelewa').length;
+      const attRate = totalStudents ? Math.round((presentCount / totalStudents) * 100) : 0;
+
+      const satMap = state.saturdayFees[state.selectedSaturday] || {};
+      const satPaid = Object.values(satMap).filter(v => v && v.paid).length;
+
+      const totalExpected = state.quarterlyFees.reduce((a, b) => a + b.expected, 0);
+      const totalPaid = state.quarterlyFees.reduce((a, b) => a + b.paid, 0);
+      const totalArrears = Math.max(0, totalExpected - totalPaid);
+
+      const pendingLeaves = state.leaveRequests.filter(r => r.status === 'Inasubiri').length;
+
+      return `
+        <div class="space-y-6">
+          <div class="bg-navy-900 text-white rounded-2xl p-5 sm:p-6 border-b-4 border-gold-500 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <p class="text-gold-400 text-xs font-bold uppercase tracking-wider">Mukhtasari wa Mwaka 2027</p>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-1">Karibu, ${state.session.userName}</h2>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">Darul Uloom Al-Islaamiyah Chamazi Vigoa, Dar es Salaam • Ada ya Robo: <strong>TZS 15,000</strong> (Miezi 3 × TZS 5,000)</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="jumpTo('registration')" class="px-4 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-xs sm:text-sm cursor-pointer">+ Sajili Mwanafunzi</button>
+              <button onclick="jumpTo('attendance')" class="px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-white border border-gold-500/40 font-bold text-xs sm:text-sm cursor-pointer">Mahudhurio</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs">
+              <p class="text-xs text-slate-500 font-semibold">Jumla ya Wanafunzi</p>
+              <p class="text-2xl font-extrabold text-navy-900 mt-1">${totalStudents}</p>
+              <p class="text-[11px] text-emerald-700 font-medium mt-1">Namba DU-2027-XXX</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs">
+              <p class="text-xs text-slate-500 font-semibold">Mahudhurio (${state.selectedDate})</p>
+              <p class="text-2xl font-extrabold text-navy-900 mt-1">${attRate}%</p>
+              <p class="text-[11px] text-slate-500 mt-1">${presentCount}/${totalStudents} wamefika</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs">
+              <p class="text-xs text-slate-500 font-semibold">Ada za Jumamosi</p>
+              <p class="text-2xl font-extrabold text-navy-900 mt-1">${satPaid}/${totalStudents}</p>
+              <p class="text-[11px] text-gold-600 font-semibold mt-1">${state.selectedSaturday}</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs">
+              <p class="text-xs text-slate-500 font-semibold">Madeni ya Robo Mwaka</p>
+              <p class="text-xl font-extrabold text-red-700 mt-1">${formatTZS(totalArrears)}</p>
+              <p class="text-[11px] text-slate-500 mt-1">Imekusanywa: ${formatTZS(totalPaid)}</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs col-span-2 lg:col-span-1">
+              <p class="text-xs text-slate-500 font-semibold">Maombi ya Ruhusa</p>
+              <p class="text-2xl font-extrabold text-navy-900 mt-1">${pendingLeaves}</p>
+              <p class="text-[11px] text-amber-700 font-semibold mt-1">Yanasubiri uthibitisho</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-navy-900">Matangazo ya Hivi Karibuni</h3>
+                <button onclick="jumpTo('announcements')" class="text-xs font-bold text-navy-700 hover:underline cursor-pointer">Yote &rarr;</button>
+              </div>
+              ${state.announcements.map(a => `
+                <div class="p-4 rounded-xl bg-slate-50 border ${a.pinned ? 'border-gold-500' : 'border-slate-200'}">
+                  <div class="flex items-center justify-between gap-2">
+                    <h4 class="font-bold text-sm text-navy-900">${a.pinned ? '📌 ' : ''}${a.title}</h4>
+                    <span class="text-[11px] text-slate-500">${a.date}</span>
+                  </div>
+                  <p class="text-xs text-slate-700 mt-1.5 leading-relaxed">${a.body}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+              <h3 class="font-extrabold text-navy-900">Kumbukumbu ya Usalama (Audit Log)</h3>
+              <div class="space-y-2 max-h-72 overflow-y-auto scrollbar-thin pr-1">
+                ${state.auditLog.map(l => `
+                  <div class="text-xs p-2.5 rounded-lg bg-navy-950/5 border border-slate-200">
+                    <p class="font-semibold text-navy-900">${l.action}</p>
+                    <p class="text-[10px] text-slate-500 mt-0.5">${l.actor} • ${l.time}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAttendance() {
+      const students = getVisibleStudents();
+      const map = state.attendance[state.selectedDate] || {};
+      const statuses = ['Yupo', 'Hayupo', 'Ruhusa', 'Amechelewa'];
+      const styles = {
+        Yupo: 'bg-emerald-600 text-white border-emerald-700',
+        Hayupo: 'bg-red-600 text-white border-red-700',
+        Ruhusa: 'bg-amber-500 text-navy-950 border-amber-600',
+        Amechelewa: 'bg-navy-800 text-gold-400 border-navy-900'
+      };
+
+      const counts = statuses.reduce((acc, st) => {
+        acc[st] = students.filter(s => map[s.id] === st).length;
+        return acc;
+      }, {});
+
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-extrabold text-navy-900">1. Mahudhurio ya Wanafunzi (2027)</h2>
+              <p class="text-xs text-slate-600">Bonyeza kitufe kimoja kurekodi hali ya mwanafunzi kwa tarehe iliyochaguliwa.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <label class="text-xs font-bold text-navy-900">Tarehe:</label>
+              <input id="att-date-input" type="date" min="2027-01-01" max="2027-12-31" value="${state.selectedDate}"
+                class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${statuses.map(st => `
+              <div class="bg-white rounded-xl p-3.5 border border-slate-200 flex items-center justify-between">
+                <span class="text-xs font-bold text-navy-900">${st}</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold ${styles[st]}">${counts[st]}</span>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-900 text-gold-400 text-xs uppercase">
+                  <tr>
+                    <th class="px-4 py-3">Usajili</th>
+                    <th class="px-4 py-3">Jina la Mwanafunzi</th>
+                    <th class="px-4 py-3">Darasa</th>
+                    <th class="px-4 py-3">Weka Mahudhurio</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${students.map(s => {
+                    const current = map[s.id] || '';
+                    return `
+                      <tr class="hover:bg-slate-50">
+                        <td class="px-4 py-3 font-mono text-xs font-bold text-navy-800 whitespace-nowrap">${s.regNo}</td>
+                        <td class="px-4 py-3 font-bold text-navy-900">${s.name}</td>
+                        <td class="px-4 py-3 text-xs text-slate-600">${s.className}</td>
+                        <td class="px-4 py-3">
+                          <div class="flex flex-wrap gap-1.5">
+                            ${statuses.map(st => {
+                              const active = current === st;
+                              const disabled = state.session.role === 'parent' ? 'opacity-60 cursor-not-allowed' : 'cursor-pointer';
+                              return `
+                                <button onclick="setAttendance('${s.id}', '${st}')" ${state.session.role === 'parent' ? 'disabled' : ''}
+                                  class="px-2.5 py-1.5 rounded-lg text-xs font-bold border transition ${disabled} ${
+                                    active ? styles[st] : 'bg-white text-navy-900 border-slate-300 hover:border-navy-900'
+                                  }">${st}</button>
+                              `;
+                            }).join('')}
+                          </div>
+                        </td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLibrary() {
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200">
+            <h2 class="text-lg font-extrabold text-navy-900">2. Maktaba ya Madrasat (Vitabu & Masomo)</h2>
+            <p class="text-xs text-slate-600">Wazazi na wanafunzi wanaweza kusoma vitabu na masomo moja kwa moja ndani ya mfumo.</p>
+          </div>
+
+          ${state.session.role === 'admin' ? `
+            <form id="form-upload-book" class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+              <h3 class="font-extrabold text-sm text-navy-900">Pakia / Ongeza Kitabu au Somo (Msimamizi)</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <input name="title" required placeholder="Jina la kitabu / somo" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+                <input name="category" required placeholder="Kundi (mf. Fiqh, Tajweed)" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+                <input name="level" required placeholder="Darasa (mf. Darasa la 1)" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input name="summary" required placeholder="Muhtasari mfupi" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+                <div>
+                  <label class="block text-[11px] font-bold text-slate-600 mb-1">Faili ya PDF / Hati (hiari)</label>
+                  <input name="bookFile" type="file" accept=".pdf,.txt,.doc,.docx" class="w-full text-xs" />
+                </div>
+              </div>
+              <textarea name="content" rows="3" placeholder="Andika maudhui ya somo au kiungo cha kusoma..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"></textarea>
+              <button type="submit" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs cursor-pointer">+ Hifadhi Kitabu Maktabani</button>
+            </form>
+          ` : ''}
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${state.books.map(b => `
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-navy-900 text-gold-400">${b.category}</span>
+                    <span class="text-xs font-semibold text-slate-500">${b.level}</span>
+                  </div>
+                  <h3 class="font-extrabold text-base text-navy-900 mt-3">${b.title}</h3>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${b.summary}</p>
+                  ${b.fileName ? `<p class="text-[11px] font-mono text-navy-700 mt-2">Faili: ${b.fileName}</p>` : ''}
+                </div>
+                <div class="flex gap-2">
+                  <button onclick="openBook('${b.id}')" class="flex-1 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-gold-400 font-bold text-xs cursor-pointer">
+                    Soma Kitabu / Somo
+                  </button>
+                  ${state.session.role === 'admin' ? `
+                    <button onclick="deleteBook('${b.id}')" class="px-3 py-2.5 rounded-xl bg-red-50 text-red-700 border border-red-200 font-bold text-xs cursor-pointer">Futa</button>
+                  ` : ''}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderRegistration() {
+      if (state.session.role === 'parent') {
+        return `<div class="bg-white rounded-2xl p-6 border border-slate-200 text-sm text-navy-900">Sehemu ya usajili mpya ni kwa ajili ya Msimamizi / Mwalimu pekee.</div>`;
+      }
+      const nextNum = 'DU-2027-' + String(state.students.length + 1).padStart(3, '0');
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <form id="form-register-student" class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between border-b pb-3">
+              <div>
+                <h2 class="text-lg font-extrabold text-navy-900">3. Usajili wa Mwanafunzi Mpya (2027)</h2>
+                <p class="text-xs text-slate-600">Mfumo unatengeneza namba ya usajili kiotomatiki.</p>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-gold-100 border border-gold-500 text-navy-900 font-mono text-xs font-extrabold">${nextNum}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-navy-900 mb-1">Jina Kamili la Mwanafunzi</label>
+                <input name="name" type="text" required placeholder="Mfano: Yusuf Ali Said" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-navy-900 mb-1">Darasa / Hatua</label>
+                <select name="className" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+                  <option>Darasa la 1 (Qaida)</option>
+                  <option>Darasa la 2 (Juzuu Amma)</option>
+                  <option>Darasa la 3 (Fiqh & Adabu)</option>
+                  <option>Hifdh Class</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-navy-900 mb-1">Jina la Mzazi / Mlezi</label>
+                <input name="parentName" type="text" required placeholder="Mfano: Ali Said" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-navy-900 mb-1">Simu ya Mzazi</label>
+                <input name="parentPhone" type="tel" required placeholder="0713 000 000" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Maelezo ya Awali ya Maendeleo</label>
+              <input name="progress" type="text" value="Ameanza masomo mapya ya 2027" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-gold-400 font-extrabold text-sm cursor-pointer">
+              Hifadhi & Tengeneza Namba ya Usajili
+            </button>
+          </form>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+            <h3 class="font-extrabold text-navy-900">Orodha ya Namba za Usajili (Rekebisha / Futa)</h3>
+            <div class="space-y-2 max-h-[34rem] overflow-y-auto scrollbar-thin">
+              ${state.students.map(s => `
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p class="font-bold text-xs text-navy-900">${s.name}</p>
+                    <p class="text-[11px] text-slate-500">${s.className} • ${s.parentName}</p>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="font-mono text-xs font-bold text-navy-800 bg-gold-100 px-2 py-1 rounded">${s.regNo}</span>
+                    <button onclick="editStudent('${s.id}')" class="px-2 py-1 rounded bg-navy-900 text-gold-400 text-[11px] font-bold cursor-pointer">Rekebisha</button>
+                    <button onclick="deleteStudent('${s.id}')" class="px-2 py-1 rounded bg-red-600 text-white text-[11px] font-bold cursor-pointer">Futa</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <form id="form-bulk-students" class="lg:col-span-3 bg-white rounded-2xl p-5 border-2 border-gold-500/50 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-extrabold text-navy-900">Ingiza Majina Yote ya Wanafunzi kwa Pamoja (Bulk Import)</h3>
+                <p class="text-xs text-slate-600">Bandika jina moja kwa mstari (au <code>Jina | Darasa | Mzazi | Simu</code>) kisha bofya kuingiza.</p>
+              </div>
+              <button type="submit" class="px-4 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-xs cursor-pointer">
+                + Ingiza Orodha 2027
+              </button>
+            </div>
+            <textarea name="bulkList" rows="4" required placeholder="Mfano:&#10;Abdulrahman Ally Juma | Darasa la 1 (Qaida) | Ally Juma | 0718000001&#10;Mariam Salim Hassan | Darasa la 2 (Juzuu Amma) | Salim Hassan | 0718000002" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono"></textarea>
+          </form>
+        </div>
+      `;
+    }
+
+    function renderPhotos() {
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-lg font-extrabold text-navy-900">5. Picha za Wanafunzi & Matukio (2027)</h2>
+              <p class="text-xs text-slate-600">Kumbukumbu za madarasa na mashindano ya Darul Uloom Al-Islaamiyah Chamazi Vigoa.</p>
+            </div>
+          </div>
+
+          ${state.session.role === 'admin' ? `
+            <form id="form-add-photo" class="bg-white rounded-2xl p-4 border border-slate-200 grid grid-cols-1 sm:grid-cols-5 gap-3">
+              <input name="title" required placeholder="Kichwa cha picha" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              <input name="className" required placeholder="Darasa (mf. Darasa la 1)" class="rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+              <input name="studentRegNo" placeholder="DU-2027-XXX (hiari)" class="rounded-xl border border-slate-300 px-3 py-2 text-sm uppercase" />
+              <input name="photoFile" type="file" accept="image/*" class="rounded-xl border border-slate-300 px-2 py-1.5 text-xs bg-slate-50" />
+              <button type="submit" class="rounded-xl bg-navy-900 text-gold-400 font-bold text-sm cursor-pointer">+ Pakia Picha</button>
+              <input name="caption" required placeholder="Maelezo mafupi" class="sm:col-span-5 rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </form>
+          ` : ''}
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            ${state.photos.map(ph => `
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                ${ph.imageUrl ? `
+                  <img src="${ph.imageUrl}" alt="${ph.title}" class="w-full h-44 object-cover" />
+                ` : `
+                  <div class="h-44 flex flex-col items-center justify-center p-4 text-center" style="background: linear-gradient(135deg, ${ph.color}, #061224);">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-gold-500/20 text-gold-400 border border-gold-400/40">${ph.className}</span>
+                    <p class="text-white font-extrabold text-sm mt-2">${ph.title}</p>
+                    <p class="text-gold-400 text-[11px] mt-1">${ph.date}</p>
+                  </div>
+                `}
+                <div class="p-4 flex items-start justify-between gap-2">
+                  <div class="text-xs text-slate-700">
+                    <p class="font-bold text-navy-900">${ph.title}</p>
+                    <p class="mt-0.5">${ph.caption}</p>
+                    ${ph.studentRegNo ? `<p class="font-mono text-[10px] text-slate-500 mt-1">${ph.studentRegNo} • ${ph.date}</p>` : ''}
+                  </div>
+                  ${state.session.role === 'admin' ? `
+                    <button onclick="deletePhoto('${ph.id}')" class="px-2 py-1 rounded bg-red-50 text-red-700 border border-red-200 text-[11px] font-bold cursor-pointer shrink-0">Futa</button>
+                  ` : ''}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLeave() {
+      const visibleStudents = getVisibleStudents();
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <form id="form-leave-request" class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3 h-fit">
+            <h2 class="text-base font-extrabold text-navy-900">6. Kuombewa Ruhusa Mwanafunzi</h2>
+            <p class="text-xs text-slate-600">Mzazi anaweza kutuma ujumbe wa kumuombea ruhusa mwanae.</p>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Mwanafunzi</label>
+              <select name="studentId" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+                ${visibleStudents.map(s => `<option value="${s.id}">${s.name} (${s.regNo})</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Tarehe ya Ruhusa</label>
+              <input name="date" type="date" min="2027-01-01" max="2027-12-31" value="${state.selectedDate}" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" required />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Sababu</label>
+              <input name="reason" type="text" required placeholder="Mfano: Safari au ugonjwa" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Ujumbe / Maelezo</label>
+              <textarea name="notes" rows="2" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" placeholder="Maelezo ya ziada kwa Mwalimu..."></textarea>
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-navy-900 text-gold-400 font-bold text-sm cursor-pointer">Tuma Ombi la Ruhusa</button>
+          </form>
+
+          <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+            <h3 class="font-extrabold text-navy-900">Orodha ya Maombi ya Ruhusa</h3>
+            ${state.leaveRequests.map(lr => {
+              const st = state.students.find(s => s.id === lr.studentId);
+              if (state.session.role === 'parent' && !visibleStudents.some(vs => vs.id === lr.studentId)) return '';
+              return `
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-bold text-sm text-navy-900">${st ? st.name : 'Mwanafunzi'} <span class="font-mono text-xs text-slate-500">(${st ? st.regNo : ''})</span></p>
+                    <p class="text-xs text-slate-700 mt-0.5"><strong>${lr.date}:</strong> ${lr.reason}</p>
+                    ${lr.notes ? `<p class="text-xs text-slate-500 mt-0.5">${lr.notes}</p>` : ''}
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${
+                      lr.status === 'Imekubaliwa' ? 'bg-emerald-100 text-emerald-800' :
+                      lr.status === 'Imekataliwa' ? 'bg-red-100 text-red-800' : 'bg-amber-100 text-amber-800'
+                    }">${lr.status}</span>
+                    ${state.session.role === 'admin' ? `
+                      <button onclick="decideLeave('${lr.id}', 'Imekubaliwa')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold cursor-pointer">Kubali</button>
+                      <button onclick="decideLeave('${lr.id}', 'Imekataliwa')" class="px-2.5 py-1 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer">Kataa</button>
+                    ` : ''}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAnnouncements() {
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200">
+            <h2 class="text-lg font-extrabold text-navy-900">7. Matangazo ya Madrasat (2027)</h2>
+          </div>
+          ${state.session.role === 'admin' ? `
+            <form id="form-announcement" class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <input name="title" required placeholder="Kichwa cha tangazo" class="sm:col-span-2 rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+                <label class="flex items-center gap-2 text-xs font-bold text-navy-900 px-2">
+                  <input type="checkbox" name="pinned" class="rounded" /> Bandika juu (Pinned)
+                </label>
+              </div>
+              <textarea name="body" rows="2" required placeholder="Andika tangazo kwa wazazi na wanafunzi..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"></textarea>
+              <button type="submit" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs cursor-pointer">Chapisha Tangazo</button>
+            </form>
+          ` : ''}
+          <div class="space-y-3">
+            ${state.announcements.map(a => `
+              <div class="bg-white rounded-2xl p-5 border ${a.pinned ? 'border-gold-500 border-2' : 'border-slate-200'}">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-extrabold text-navy-900">${a.pinned ? '📌 ' : ''}${a.title}</h3>
+                  <span class="text-xs text-slate-500">${a.date}</span>
+                </div>
+                <p class="text-sm text-slate-700 mt-2">${a.body}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSaturdayFees() {
+      const satDate = new Date(state.selectedSaturday + 'T00:00:00');
+      const monthIdx = isNaN(satDate) ? 0 : satDate.getMonth();
+      const saturdays = getSaturdays2027(monthIdx);
+      const map = state.saturdayFees[state.selectedSaturday] || {};
+
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-lg font-extrabold text-navy-900">8. Ada za Jumamosi — Kalenda 2027</h2>
+                <p class="text-xs text-slate-600">Chagua Jumamosi husika kwenye kalenda kisha thibitisha malipo ya kila mwanafunzi.</p>
+              </div>
+              <select id="sat-month-select" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-bold">
+                ${MONTHS_SW.map((m, idx) => `<option value="${idx}" ${idx === monthIdx ? 'selected' : ''}>${m} 2027</option>`).join('')}
+              </select>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              ${saturdays.map(d => {
+                const active = d === state.selectedSaturday;
+                return `
+                  <button onclick="selectSaturday('${d}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold border cursor-pointer ${
+                    active ? 'bg-navy-900 text-gold-400 border-gold-500' : 'bg-slate-50 text-navy-900 border-slate-300 hover:border-navy-900'
+                  }">Jumamosi ${d}</button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-900 text-gold-400 text-xs uppercase">
+                  <tr>
+                    <th class="px-4 py-3">Mwanafunzi</th>
+                    <th class="px-4 py-3">Hali & Maelezo</th>
+                    <th class="px-4 py-3">Kitendo</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${state.students.map(s => {
+                    const rec = map[s.id] || { paid: false, paidAt: null, note: `Haijalipwa kwa Jumamosi ${state.selectedSaturday}` };
+                    return `
+                      <tr>
+                        <td class="px-4 py-3">
+                          <p class="font-bold text-navy-900">${s.name}</p>
+                          <p class="font-mono text-xs text-slate-500">${s.regNo}</p>
+                        </td>
+                        <td class="px-4 py-3 text-xs">
+                          <span class="px-2 py-0.5 rounded font-bold ${rec.paid ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                            ${rec.paid ? 'Imelipwa' : 'Haijalipwa'}
+                          </span>
+                          <p class="text-slate-600 mt-1">${rec.note}${rec.paidAt ? ` (${rec.paidAt})` : ''}</p>
+                        </td>
+                        <td class="px-4 py-3">
+                          <button onclick="toggleSaturdayFee('${s.id}')" class="px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer ${
+                            rec.paid ? 'bg-slate-200 text-navy-900 hover:bg-slate-300' : 'bg-gold-500 text-navy-950 hover:bg-gold-400'
+                          }">${rec.paid ? 'Batilisha Uthibitisho' : 'Thibitisha Malipo'}</button>
+                        </td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderQuarterlyFees() {
+      const settings = state.settings || SEED_DATA.settings;
+      return `
+        <div class="space-y-5">
+          <div class="bg-navy-900 text-white rounded-2xl p-5 border-b-4 border-gold-500 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-extrabold text-gold-400">9. Ada za Mwezi / Robo Mwaka (2027)</h2>
+              <p class="text-xs text-slate-300 mt-1">Mkuu: <strong>${settings.headTeacher}</strong> • Simu: <strong>${settings.phone}</strong> • Email: <strong>${settings.email || 'darululoomalislaamiya@gmail.com'}</strong> • Miezi 3 = <strong>TZS 15,000</strong> (<strong>TZS 5,000 / mwezi</strong>).</p>
+            </div>
+            <div class="px-4 py-2 rounded-xl bg-navy-800 border border-gold-500/40 text-xs">
+              <span class="text-slate-300">Kiwango:</span> <strong class="text-gold-400">TZS 5,000 × 3 = TZS 15,000</strong>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-900 text-gold-400 text-xs uppercase">
+                  <tr>
+                    <th class="px-4 py-3">Mwanafunzi</th>
+                    <th class="px-4 py-3">Kipindi</th>
+                    <th class="px-4 py-3">Imelipwa</th>
+                    <th class="px-4 py-3">Deni</th>
+                    <th class="px-4 py-3">Rekodi Malipo</th>
+                    <th class="px-4 py-3">Risiti</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${state.quarterlyFees.map(q => {
+                    const s = state.students.find(st => st.id === q.studentId);
+                    if (!s) return '';
+                    const debt = Math.max(0, q.expected - q.paid);
+                    return `
+                      <tr>
+                        <td class="px-4 py-3">
+                          <p class="font-bold text-navy-900">${s.name}</p>
+                          <p class="font-mono text-xs text-slate-500">${s.regNo}</p>
+                        </td>
+                        <td class="px-4 py-3 text-xs">${q.quarter}</td>
+                        <td class="px-4 py-3 font-bold text-emerald-700">${formatTZS(q.paid)}</td>
+                        <td class="px-4 py-3 font-bold ${debt > 0 ? 'text-red-700' : 'text-emerald-700'}">${formatTZS(debt)}</td>
+                        <td class="px-4 py-3">
+                          <div class="flex flex-wrap gap-1.5">
+                            <button onclick="recordQuarterlyPayment('${q.id}', 5000)" class="px-2.5 py-1.5 rounded-lg bg-navy-900 text-gold-400 text-xs font-bold cursor-pointer">+5,000</button>
+                            <button onclick="recordQuarterlyPayment('${q.id}', 15000)" class="px-2.5 py-1.5 rounded-lg bg-gold-500 text-navy-950 text-xs font-extrabold cursor-pointer">Lipa 15,000</button>
+                          </div>
+                        </td>
+                        <td class="px-4 py-3">
+                          <button onclick="openReceipt('${q.id}')" class="px-3 py-1.5 rounded-lg border border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-gold-400 text-xs font-bold cursor-pointer">Risiti</button>
+                        </td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderParentsAdmin() {
+      const inviteUrl = `${location.origin}${location.pathname}?invite=2027`;
+      return `
+        <div class="space-y-5">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-lg font-extrabold text-navy-900">4. Ukurasa wa Wazazi & Kiungo cha Kujisajili</h2>
+              <p class="text-xs text-slate-600">Tuma kiungo hiki kwa wazazi ili wajitengenezee akaunti na kuunganishwa na watoto wao.</p>
+            </div>
+            <button id="btn-copy-invite" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs cursor-pointer">Nakili Kiungo cha Wazazi</button>
+          </div>
+          <div class="p-4 rounded-xl bg-gold-100 border border-gold-500 text-xs font-mono text-navy-900 break-all" id="invite-link-text">${inviteUrl}</div>
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+            <h3 class="font-extrabold text-navy-900">Akaunti za Wazazi Zilizoundwa (Rekebisha / Futa)</h3>
+            ${state.parentAccounts.map(p => `
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="font-bold text-sm text-navy-900">${p.name}</p>
+                  <p class="text-xs text-slate-600">Simu: ${p.phone} • Watoto: <strong>${p.studentRegNos.join(', ')}</strong></p>
+                </div>
+                <div class="flex gap-2">
+                  <button onclick="loginAsParent('${p.id}')" class="px-3 py-1.5 rounded-lg bg-navy-900 text-gold-400 text-xs font-bold cursor-pointer">Fungua Ukurasa</button>
+                  <button onclick="editParentAccount('${p.id}')" class="px-3 py-1.5 rounded-lg bg-gold-500 text-navy-950 text-xs font-bold cursor-pointer">Rekebisha</button>
+                  <button onclick="deleteParentAccount('${p.id}')" class="px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer">Futa</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderParentPortal() {
+      const children = getVisibleStudents();
+      const parent = state.parentAccounts.find(p => p.id === state.session.parentId);
+      return `
+        <div class="space-y-5">
+          <div class="bg-navy-900 text-white rounded-2xl p-5 border-b-4 border-gold-500">
+            <p class="text-gold-400 text-xs font-bold uppercase">Ukurasa wa Mzazi</p>
+            <h2 class="text-xl font-extrabold mt-1">Karibu, ${parent ? parent.name : state.session.userName}</h2>
+            <p class="text-xs text-slate-300 mt-1">Fuatilia mahudhurio, maendeleo, madeni ya ada, masomo, picha na tuma maoni kwa Madrasat.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${children.map(ch => {
+              const q = state.quarterlyFees.find(x => x.studentId === ch.id);
+              const debt = q ? Math.max(0, q.expected - q.paid) : QUARTERLY_FEE_TZS;
+              const latestAtt = state.attendance[state.selectedDate]?.[ch.id] || 'Haijarekodiwa';
+              return `
+                <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-extrabold text-navy-900">${ch.name}</h3>
+                    <span class="font-mono text-xs font-bold bg-gold-100 px-2 py-0.5 rounded">${ch.regNo}</span>
+                  </div>
+                  <p class="text-xs text-slate-600">${ch.className} • Mahudhurio (${state.selectedDate}): <strong>${latestAtt}</strong></p>
+                  <p class="text-xs text-slate-700">Maendeleo: ${ch.progress}</p>
+                  <div class="pt-2 border-t flex items-center justify-between text-xs">
+                    <span>Deni la Robo Mwaka:</span>
+                    <strong class="${debt > 0 ? 'text-red-700' : 'text-emerald-700'}">${formatTZS(debt)}</strong>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <form id="form-parent-feedback" class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+            <h3 class="font-extrabold text-navy-900">Tuma Maoni au Ushauri Kwa Madrasat</h3>
+            <textarea name="message" rows="2" required placeholder="Andika ujumbe wako kwa Ustadh Ahmad..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"></textarea>
+            <button type="submit" class="px-4 py-2 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs cursor-pointer">Tuma Maoni</button>
+          </form>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-2">
+            <h3 class="font-extrabold text-navy-900 text-sm">Maoni Yaliyotumwa</h3>
+            ${state.feedback.map(f => `
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+                <p class="font-bold text-navy-900">${f.parentName} <span class="text-slate-500 font-normal">(${f.date})</span></p>
+                <p class="text-slate-700 mt-1">${f.message}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSettings() {
+      if (state.session.role === 'parent') {
+        return `<div class="bg-white rounded-2xl p-6 border border-slate-200 text-sm text-navy-900">Mipangilio ya Madrasat inasimamiwa na Msimamizi / Mwalimu Mkuu (Ustadh Ahmad).</div>`;
+      }
+      const settings = state.settings || SEED_DATA.settings;
+      return `
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 space-y-5 max-w-2xl">
+          <div>
+            <h2 class="text-lg font-extrabold text-navy-900">10. Mipangilio ya Madrasat & Nembo (2027)</h2>
+            <p class="text-xs text-slate-600">Hariri jina la Mwalimu Mkuu, namba ya simu ya Madrasat, au pakia nembo mpya ya duara.</p>
+          </div>
+          <form id="form-settings" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Jina la Mwalimu Mkuu</label>
+              <input name="headTeacher" value="${settings.headTeacher}" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Namba ya Simu ya Madrasat</label>
+              <input name="phone" value="${settings.phone}" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Email ya Madrasat</label>
+              <input name="email" type="email" value="${settings.email || 'darululoomalislaamiya@gmail.com'}" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy-900 mb-1">Badili Nembo ya Madrasat (PNG/JPG)</label>
+              <input name="logoFile" type="file" accept="image/*" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs bg-slate-50" />
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy-900 text-gold-400 font-extrabold text-sm cursor-pointer">Hifadhi Mipangilio</button>
+              <button type="button" onclick="resetLogoToDefault()" class="px-4 py-2.5 rounded-xl bg-slate-100 text-navy-900 font-bold text-xs cursor-pointer">Tumia darul uloom logo png.jpg</button>
+            </div>
+          </form>
+        </div>
+      `;
+    }
+
+    function renderAll() {
+      renderNav();
+      const c = document.getElementById('view-container');
+      const map = {
+        dashboard: renderDashboard,
+        attendance: renderAttendance,
+        library: renderLibrary,
+        registration: renderRegistration,
+        parents: renderParentsAdmin,
+        parent_portal: renderParentPortal,
+        photos: renderPhotos,
+        leave: renderLeave,
+        announcements: renderAnnouncements,
+        saturday: renderSaturdayFees,
+        quarterly: renderQuarterlyFees,
+        settings: renderSettings
+      };
+      c.innerHTML = (map[state.activeTab] || renderDashboard)();
+      bindDynamicEvents();
+    }
+
+    function bindDynamicEvents() {
+      const attDate = document.getElementById('att-date-input');
+      if (attDate) attDate.addEventListener('change', e => {
+        state.selectedDate = e.target.value || '2027-01-02';
+        saveState();
+        renderAll();
+      });
+
+      const satMonth = document.getElementById('sat-month-select');
+      if (satMonth) satMonth.addEventListener('change', e => {
+        const mIdx = Number(e.target.value);
+        const sats = getSaturdays2027(mIdx);
+        if (sats.length) {
+          state.selectedSaturday = sats[0];
+          saveState();
+          renderAll();
+        }
+      });
+
+      const bookForm = document.getElementById('form-upload-book');
+      if (bookForm) bookForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(bookForm);
+        const file = fd.get('bookFile');
+        const finishSave = (fileName, fileUrl, fileText) => {
+          state.books.unshift({
+            id: 'b' + Date.now(),
+            title: fd.get('title').trim(),
+            category: fd.get('category').trim(),
+            level: fd.get('level').trim(),
+            summary: fd.get('summary').trim(),
+            content: fileText || fd.get('content').trim() || 'Kitabu kimepakiwa maktabani.',
+            fileName, fileUrl
+          });
+          logAudit(`Amepakia kitabu maktabani: ${fd.get('title')}`);
+          saveState();
+          showToast('Kitabu kimeongezwa maktabani.');
+          renderAll();
+        };
+        if (file && file.size > 0) {
+          const url = URL.createObjectURL(file);
+          if (file.type.startsWith('text/')) {
+            const reader = new FileReader();
+            reader.onload = () => finishSave(file.name, url, String(reader.result || ''));
+            reader.readAsText(file);
+          } else {
+            finishSave(file.name, url, '');
+          }
+        } else {
+          finishSave('', '', '');
+        }
+      });
+
+      const photoForm = document.getElementById('form-add-photo');
+      if (photoForm) photoForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(photoForm);
+        const file = fd.get('photoFile');
+        const savePhoto = (imageUrl) => {
+          state.photos.unshift({
+            id: 'ph' + Date.now(),
+            title: fd.get('title').trim(),
+            className: fd.get('className').trim(),
+            studentRegNo: (fd.get('studentRegNo') || '').toString().trim().toUpperCase(),
+            date: state.selectedDate,
+            caption: fd.get('caption').trim(),
+            color: '#0B1F3A',
+            imageUrl
+          });
+          logAudit(`Amepakia picha: ${fd.get('title')}`);
+          saveState();
+          showToast('Picha imeongezwa kwenye galari.');
+          renderAll();
+        };
+        if (file && file.size > 0) {
+          const reader = new FileReader();
+          reader.onload = () => savePhoto(String(reader.result || ''));
+          reader.readAsDataURL(file);
+        } else {
+          savePhoto('');
+        }
+      });
+
+      const settingsForm = document.getElementById('form-settings');
+      if (settingsForm) settingsForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(settingsForm);
+        const file = fd.get('logoFile');
+        const applySettings = (logoDataUrl) => {
+          state.settings = {
+            ...(state.settings || SEED_DATA.settings),
+            headTeacher: fd.get('headTeacher').trim(),
+            phone: fd.get('phone').trim(),
+            email: (fd.get('email') || 'darululoomalislaamiya@gmail.com').toString().trim(),
+            logoDataUrl: logoDataUrl !== undefined ? logoDataUrl : (state.settings?.logoDataUrl || '')
+          };
+          logAudit('Amesasisha mipangilio ya Madrasat na nembo');
+          saveState();
+          showToast('Mipangilio imehifadhiwa.');
+          renderAll();
+        };
+        if (file && file.size > 0) {
+          const reader = new FileReader();
+          reader.onload = () => applySettings(String(reader.result || ''));
+          reader.readAsDataURL(file);
+        } else {
+          applySettings(undefined);
+        }
+      });
+
+      const copyInvite = document.getElementById('btn-copy-invite');
+      if (copyInvite) copyInvite.addEventListener('click', () => {
+        const text = document.getElementById('invite-link-text').textContent;
+        copyText(text);
+        showToast('Kiungo cha wazazi kimenakiliwa!');
+      });
+
+      const regForm = document.getElementById('form-register-student');
+      if (regForm) regForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(regForm);
+        const id = 's' + Date.now();
+        const regNo = 'DU-2027-' + String(state.students.length + 1).padStart(3, '0');
+        const student = {
+          id, regNo,
+          name: fd.get('name').trim(),
+          className: fd.get('className'),
+          parentName: fd.get('parentName').trim(),
+          parentPhone: fd.get('parentPhone').trim(),
+          progress: fd.get('progress').trim(),
+          status2027: 'Hai'
+        };
+        state.students.push(student);
+        state.quarterlyFees.push({
+          id: 'q' + Date.now(),
+          receiptNo: 'RCT-2027-' + String(state.quarterlyFees.length + 1).padStart(3, '0'),
+          studentId: id,
+          quarter: 'Robo 1 (Jan–Mar 2027)',
+          months: 3, expected: QUARTERLY_FEE_TZS, paid: 0, date: null, method: '-'
+        });
+        logAudit(`Amesajili mwanafunzi ${student.name} (${regNo})`);
+        saveState();
+        showToast(`Ameongezwa: ${student.name} — ${regNo}`);
+        renderAll();
+      });
+
+      const bulkForm = document.getElementById('form-bulk-students');
+      if (bulkForm) bulkForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(bulkForm);
+        const lines = String(fd.get('bulkList') || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        let added = 0;
+        lines.forEach(line => {
+          const parts = line.split('|').map(p => p.trim());
+          const name = parts[0];
+          if (!name) return;
+          const id = 's' + Date.now() + '_' + added;
+          const regNo = 'DU-2027-' + String(state.students.length + 1).padStart(3, '0');
+          state.students.push({
+            id, regNo, name,
+            className: parts[1] || 'Darasa la 1 (Qaida)',
+            parentName: parts[2] || 'Mzazi / Mlezi',
+            parentPhone: parts[3] || '+255718082460',
+            progress: 'Ameingizwa kwenye orodha ya 2027',
+            status2027: 'Hai'
+          });
+          state.quarterlyFees.push({
+            id: 'q' + Date.now() + '_' + added,
+            receiptNo: 'RCT-2027-' + String(state.quarterlyFees.length + 1).padStart(3, '0'),
+            studentId: id,
+            quarter: 'Robo 1 (Jan–Mar 2027)',
+            months: 3, expected: QUARTERLY_FEE_TZS, paid: 0, date: null, method: '-'
+          });
+          added++;
+        });
+        if (added > 0) {
+          logAudit(`Ameingiza wanafunzi ${added} kwa pamoja`);
+          saveState();
+          showToast(`Wanafunzi ${added} wameongezwa kwenye mfumo wa 2027.`);
+          renderAll();
+        }
+      });
+
+      const leaveForm = document.getElementById('form-leave-request');
+      if (leaveForm) leaveForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(leaveForm);
+        state.leaveRequests.unshift({
+          id: 'lr' + Date.now(),
+          studentId: fd.get('studentId'),
+          date: fd.get('date'),
+          reason: fd.get('reason'),
+          notes: fd.get('notes'),
+          status: 'Inasubiri',
+          createdAt: new Date().toISOString().slice(0, 16).replace('T', ' ')
+        });
+        logAudit(`Ametuma ombi la ruhusa kwa tarehe ${fd.get('date')}`);
+        saveState();
+        showToast('Ombi la ruhusa limetumwa.');
+        renderAll();
+      });
+
+      const annForm = document.getElementById('form-announcement');
+      if (annForm) annForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(annForm);
+        state.announcements.unshift({
+          id: 'a' + Date.now(),
+          title: fd.get('title').trim(),
+          pinned: Boolean(fd.get('pinned')),
+          date: new Date().toISOString().slice(0, 10),
+          body: fd.get('body').trim()
+        });
+        logAudit(`Amechapisha tangazo: ${fd.get('title')}`);
+        saveState();
+        showToast('Tangazo limechapishwa.');
+        renderAll();
+      });
+
+      const fbForm = document.getElementById('form-parent-feedback');
+      if (fbForm) fbForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(fbForm);
+        state.feedback.unshift({
+          id: 'fb' + Date.now(),
+          parentName: state.session.userName,
+          studentRegNo: getVisibleStudents()[0]?.regNo || '2027',
+          message: fd.get('message').trim(),
+          date: new Date().toISOString().slice(0, 10)
+        });
+        logAudit('Mzazi ametuma maoni');
+        saveState();
+        showToast('Maoni yako yamepokelewa.');
+        renderAll();
+      });
+    }
+
+    window.jumpTo = (tab) => {
+      state.activeTab = tab;
+      saveState();
+      renderAll();
+    };
+
+    window.setAttendance = (studentId, status) => {
+      if (state.session.role === 'parent') return;
+      if (!state.attendance[state.selectedDate]) state.attendance[state.selectedDate] = {};
+      state.attendance[state.selectedDate][studentId] = status;
+      const st = state.students.find(s => s.id === studentId);
+      logAudit(`Mahudhurio ${st ? st.name : studentId}: ${status} (${state.selectedDate})`);
+      saveState();
+      renderAll();
+    };
+
+    window.selectSaturday = (dateStr) => {
+      state.selectedSaturday = dateStr;
+      saveState();
+      renderAll();
+    };
+
+    window.toggleSaturdayFee = (studentId) => {
+      if (!state.saturdayFees[state.selectedSaturday]) state.saturdayFees[state.selectedSaturday] = {};
+      const current = state.saturdayFees[state.selectedSaturday][studentId] || { paid: false, paidAt: null, note: '' };
+      const nextPaid = !current.paid;
+      const now = new Date().toISOString().slice(0, 16).replace('T', ' ');
+      state.saturdayFees[state.selectedSaturday][studentId] = {
+        paid: nextPaid,
+        paidAt: nextPaid ? now : null,
+        note: nextPaid ? `Imethibitishwa kwa Jumamosi ${state.selectedSaturday}` : `Haijalipwa kwa Jumamosi ${state.selectedSaturday}`
+      };
+      const st = state.students.find(s => s.id === studentId);
+      logAudit(`Ada ya Jumamosi (${state.selectedSaturday}) ${st ? st.name : studentId}: ${nextPaid ? 'Imelipwa' : 'Imebatilishwa'}`);
+      saveState();
+      showToast(nextPaid ? 'Malipo ya Jumamosi yamethibitishwa.' : 'Uthibitisho umebatilishwa.');
+      renderAll();
+    };
+
+    window.recordQuarterlyPayment = (qId, amount) => {
+      const q = state.quarterlyFees.find(x => x.id === qId);
+      if (!q) return;
+      q.paid = Math.min(q.expected, (q.paid || 0) + amount);
+      q.date = new Date().toISOString().slice(0, 10);
+      q.method = 'Imethibitishwa';
+      const st = state.students.find(s => s.id === q.studentId);
+      logAudit(`Malipo ya ada ${formatTZS(amount)} — ${st ? st.name : q.studentId} (${q.receiptNo})`);
+      saveState();
+      showToast(`Malipo ya ${formatTZS(amount)} yamerekodiwa.`);
+      renderAll();
+    };
+
+    window.editStudent = (id) => {
+      const s = state.students.find(x => x.id === id);
+      if (!s) return;
+      const nextName = prompt('Rekebisha jina la mwanafunzi:', s.name);
+      if (!nextName) return;
+      const nextClass = prompt('Rekebisha darasa:', s.className) || s.className;
+      s.name = nextName.trim();
+      s.className = nextClass.trim();
+      logAudit(`Amerekebisha mwanafunzi ${s.regNo}`);
+      saveState();
+      showToast('Taarifa za mwanafunzi zimerekebishwa.');
+      renderAll();
+    };
+
+    window.deleteStudent = (id) => {
+      const idx = state.students.findIndex(x => x.id === id);
+      if (idx === -1) return;
+      const removed = state.students[idx];
+      state.students.splice(idx, 1);
+      state.quarterlyFees = state.quarterlyFees.filter(q => q.studentId !== id);
+      logAudit(`Amefuta mwanafunzi ${removed.regNo} (${removed.name})`);
+      saveState();
+      showToast(`Mwanafunzi ${removed.name} amefutwa.`);
+      renderAll();
+    };
+
+    window.editParentAccount = (id) => {
+      const p = state.parentAccounts.find(x => x.id === id);
+      if (!p) return;
+      const nextName = prompt('Rekebisha jina la mzazi:', p.name);
+      if (!nextName) return;
+      const nextPhone = prompt('Rekebisha namba ya simu:', p.phone) || p.phone;
+      p.name = nextName.trim();
+      p.phone = nextPhone.trim();
+      logAudit(`Amerekebisha akaunti ya mzazi: ${p.name}`);
+      saveState();
+      showToast('Akaunti ya mzazi imerekebishwa.');
+      renderAll();
+    };
+
+    window.deleteParentAccount = (id) => {
+      const idx = state.parentAccounts.findIndex(x => x.id === id);
+      if (idx === -1) return;
+      const removed = state.parentAccounts[idx];
+      state.parentAccounts.splice(idx, 1);
+      logAudit(`Amefuta akaunti ya mzazi: ${removed.name}`);
+      saveState();
+      showToast(`Akaunti ya ${removed.name} imefutwa.`);
+      renderAll();
+    };
+
+    window.deleteBook = (id) => {
+      state.books = state.books.filter(b => b.id !== id);
+      logAudit(`Amefuta kitabu maktabani (${id})`);
+      saveState();
+      showToast('Kitabu kimefutwa.');
+      renderAll();
+    };
+
+    window.deletePhoto = (id) => {
+      state.photos = state.photos.filter(p => p.id !== id);
+      logAudit(`Amefuta picha (${id})`);
+      saveState();
+      showToast('Picha imefutwa.');
+      renderAll();
+    };
+
+    window.resetLogoToDefault = () => {
+      state.settings = { ...(state.settings || SEED_DATA.settings), logoDataUrl: '' };
+      logAudit('Amerejesha nembo chaguomsingi ya Madrasat');
+      saveState();
+      showToast('Nembo ya darul uloom logo png.jpg imerejeshwa.');
+      renderAll();
+    };
+
+    window.openReceipt = (qId) => {
+      const q = state.quarterlyFees.find(x => x.id === qId);
+      const s = state.students.find(st => st.id === q.studentId);
+      const settings = state.settings || SEED_DATA.settings;
+      if (!q || !s) return;
+      const debt = Math.max(0, q.expected - q.paid);
+      const email = settings.email || 'darululoomalislaamiya@gmail.com';
+      const summary = `RISITI — ${settings.madrasatName}\nMkuu: ${settings.headTeacher} | Simu: ${settings.phone} | Email: ${email}\nRisiti: ${q.receiptNo}\nMwanafunzi: ${s.name} (${s.regNo})\nKipindi: ${q.quarter} (Miezi 3 = TZS 15,000 | Mwezi = TZS 5,000)\nImelipwa: ${formatTZS(q.paid)}\nDeni Lililobaki: ${formatTZS(debt)}`;
+      document.getElementById('receipt-printable').dataset.summary = summary;
+      document.getElementById('receipt-printable').innerHTML = `
+        <div class="text-center border-b-2 border-navy-900 pb-3 flex flex-col items-center">
+          <img src="${settings.logoDataUrl || 'darul uloom logo png.jpg'}" alt="Logo" class="w-14 h-14 rounded-full object-cover border-2 border-gold-500 mb-2" onerror="this.style.display='none'" />
+          <p class="text-xs font-bold text-gold-600 uppercase">${settings.madrasatName}</p>
+          <h3 class="text-lg font-extrabold text-navy-900">RISITI YA MALIPO YA ADA (2027)</h3>
+          <p class="text-[11px] text-slate-600">Mkuu: <strong>${settings.headTeacher}</strong> • Simu: <strong>${settings.phone}</strong> • <strong>${email}</strong></p>
+          <p class="text-xs text-slate-500 mt-0.5">Na. ya Risiti: <strong class="font-mono">${q.receiptNo}</strong></p>
+        </div>
+        <div class="space-y-2 text-xs">
+          <div class="flex justify-between"><span class="text-slate-500">Mwanafunzi:</span><strong class="text-navy-900">${s.name}</strong></div>
+          <div class="flex justify-between"><span class="text-slate-500">Namba ya Usajili:</span><strong class="font-mono">${s.regNo}</strong></div>
+          <div class="flex justify-between"><span class="text-slate-500">Kipindi cha Ada:</span><strong>${q.quarter}</strong></div>
+          <div class="flex justify-between"><span class="text-slate-500">Kiwango (Miezi 3):</span><strong>${formatTZS(q.expected)} (${formatTZS(MONTHLY_FEE_TZS)}/mwezi)</strong></div>
+          <div class="flex justify-between text-emerald-700"><span>Kiasi Kilicholipwa:</span><strong>${formatTZS(q.paid)}</strong></div>
+          <div class="flex justify-between text-red-700 border-t pt-2"><span>Deni Lililobaki:</span><strong>${formatTZS(debt)}</strong></div>
+        </div>
+        <p class="text-[11px] text-slate-500 bg-slate-50 p-3 rounded-xl">
+          Risiti hii imetolewa na mfumo wa Darul Uloom Al-Islaamiyah Chamazi Vigoa, Dar es Salaam. Unaweza kuituma kwa mzazi kupitia WhatsApp au kuchapisha.
+        </p>
+      `;
+      const modal = document.getElementById('receipt-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.decideLeave = (id, status) => {
+      const lr = state.leaveRequests.find(x => x.id === id);
+      if (!lr) return;
+      lr.status = status;
+      if (status === 'Imekubaliwa') {
+        if (!state.attendance[lr.date]) state.attendance[lr.date] = {};
+        state.attendance[lr.date][lr.studentId] = 'Ruhusa';
+      }
+      logAudit(`Ombi la ruhusa ${id}: ${status}`);
+      saveState();
+      renderAll();
+    };
+
+    window.openBook = (bookId) => {
+      const b = state.books.find(x => x.id === bookId);
+      if (!b) return;
+      document.getElementById('reader-title').textContent = b.title;
+      document.getElementById('reader-meta').textContent = `${b.category} • ${b.level}`;
+      document.getElementById('reader-body').innerHTML = b.content.split('\n\n').map(p => `<p class="whitespace-pre-line">${p}</p>`).join('');
+      const m = document.getElementById('reader-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    };
+
+    window.loginAsParent = (parentId) => {
+      const p = state.parentAccounts.find(x => x.id === parentId);
+      if (!p) return;
+      state.session = { role: 'parent', userName: p.name, parentId: p.id };
+      state.activeTab = 'parent_portal';
+      logAudit(`Ameingia kama Mzazi: ${p.name}`);
+      saveState();
+      closeAuthModal();
+      renderAll();
+    };
+
+    function openAuthModal(tab = 'admin') {
+      const sel = document.getElementById('parent-account-select');
+      sel.innerHTML = state.parentAccounts.map(p => `<option value="${p.id}">${p.name} (${p.studentRegNos.join(', ')})</option>`).join('');
+      switchAuthTab(tab);
+      const m = document.getElementById('auth-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeAuthModal() {
+      const m = document.getElementById('auth-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function switchAuthTab(tab) {
+      document.querySelectorAll('.auth-tab').forEach(btn => {
+        const active = btn.dataset.authTab === tab;
+        btn.className = `auth-tab py-2 rounded-lg text-xs font-bold cursor-pointer ${active ? 'bg-navy-900 text-gold-400' : 'text-navy-900'}`;
+      });
+      document.getElementById('form-admin-login').classList.toggle('hidden', tab !== 'admin');
+      document.getElementById('form-parent-login').classList.toggle('hidden', tab !== 'parent');
+      document.getElementById('form-parent-signup').classList.toggle('hidden', tab !== 'signup');
+    }
+
+    function copyText(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+
+    document.getElementById('global-search').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      const panel = document.getElementById('search-results-panel');
+      if (!q) { panel.classList.add('hidden'); return; }
+      const matches = state.students.filter(s =>
+        s.name.toLowerCase().includes(q) ||
+        s.regNo.toLowerCase().includes(q) ||
+        s.className.toLowerCase().includes(q) ||
+        s.parentName.toLowerCase().includes(q)
+      );
+      document.getElementById('search-count').textContent = matches.length;
+      document.getElementById('search-results-list').innerHTML = matches.length ? matches.map(s => `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-bold text-navy-800">${s.regNo}</span>
+            <span class="text-[11px] text-slate-500">${s.className}</span>
+          </div>
+          <p class="font-bold text-sm text-navy-900 mt-1">${s.name}</p>
+          <p class="text-xs text-slate-600">Mzazi: ${s.parentName} (${s.parentPhone})</p>
+        </div>
+      `).join('') : '<p class="text-xs text-slate-500">Hakuna mwanafunzi aliyepatikana.</p>';
+      panel.classList.remove('hidden');
+    });
+
+    document.getElementById('btn-clear-search').addEventListener('click', () => {
+      document.getElementById('global-search').value = '';
+      document.getElementById('search-results-panel').classList.add('hidden');
+    });
+
+    document.getElementById('btn-switch-role').addEventListener('click', () => openAuthModal('admin'));
+    document.getElementById('close-auth-modal').addEventListener('click', closeAuthModal);
+    document.querySelectorAll('.auth-tab').forEach(btn => btn.addEventListener('click', () => switchAuthTab(btn.dataset.authTab)));
+
+    document.getElementById('form-admin-login').addEventListener('submit', e => {
+      e.preventDefault();
+      const pin = document.getElementById('admin-pin').value.trim();
+      if (pin !== '2027') { showToast('PIN si sahihi. Tumia 2027 kwa majaribio.', 'error'); return; }
+      state.session = { role: 'admin', userName: document.getElementById('admin-user').value.trim() || 'Msimamizi', parentId: null };
+      state.activeTab = 'dashboard';
+      logAudit('Ameingia kama Msimamizi / Mwalimu');
+      saveState();
+      closeAuthModal();
+      showToast('Karibu kwenye dashibodi ya Msimamizi.');
+      renderAll();
+    });
+
+    document.getElementById('form-parent-login').addEventListener('submit', e => {
+      e.preventDefault();
+      const id = document.getElementById('parent-account-select').value;
+      const pin = document.getElementById('parent-pin-input').value.trim();
+      const p = state.parentAccounts.find(x => x.id === id);
+      if (!p || p.pin !== pin) { showToast('PIN ya mzazi si sahihi.', 'error'); return; }
+      loginAsParent(p.id);
+    });
+
+    document.getElementById('form-parent-signup').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('signup-parent-name').value.trim();
+      const phone = document.getElementById('signup-parent-phone').value.trim();
+      const regNo = document.getElementById('signup-student-reg').value.trim().toUpperCase();
+      const pin = document.getElementById('signup-parent-pin').value.trim();
+      const student = state.students.find(s => s.regNo === regNo);
+      if (!student) { showToast(`Namba ya usajili ${regNo} haipo.`, 'error'); return; }
+
+      let existing = state.parentAccounts.find(p => p.phone === phone);
+      if (existing) {
+        if (!existing.studentRegNos.includes(regNo)) existing.studentRegNos.push(regNo);
+        existing.pin = pin;
+      } else {
+        existing = { id: 'p' + Date.now(), name, phone, pin, studentRegNos: [regNo], createdAt: '2027-01-01' };
+        state.parentAccounts.push(existing);
+      }
+      logAudit(`Mzazi ${name} amejisajili na kuunganishwa na ${regNo}`);
+      saveState();
+      showToast(`Akaunti imeundwa na kuunganishwa na ${student.name}!`);
+      loginAsParent(existing.id);
+    });
+
+    document.getElementById('close-reader-modal').addEventListener('click', () => {
+      const m = document.getElementById('reader-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+
+    document.getElementById('close-receipt-modal').addEventListener('click', () => {
+      const m = document.getElementById('receipt-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+
+    document.getElementById('btn-copy-receipt').addEventListener('click', () => {
+      const summary = document.getElementById('receipt-printable').dataset.summary || '';
+      if (!summary) return;
+      copyText(summary);
+      showToast('Ujumbe wa risiti umenakiliwa kwa WhatsApp.');
+    });
+
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'darul-uloom-2027-backup.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup ya JSON imepakuliwa.');
+    });
+
+    document.getElementById('input-import-json').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const imported = JSON.parse(String(reader.result || '{}'));
+          state = { ...structuredClone(SEED_DATA), ...imported };
+          logAudit('Ameingiza backup ya JSON ya mwaka 2027');
+          saveState();
+          showToast('Data ya JSON imeingizwa kwa mafanikio.');
+          renderAll();
+        } catch (err) {
+          showToast('Faili la JSON si sahihi.', 'error');
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById('btn-reset-demo').addEventListener('click', () => {
+      state = structuredClone(SEED_DATA);
+      saveState();
+      showToast('Data ya majaribio ya 2027 imerejeshwa.');
+      renderAll();
+    });
+
+    renderAll();
+    if (new URLSearchParams(location.search).get('invite')) {
+      openAuthModal('signup');
+    }
+  </script>
+</body>
+</html>

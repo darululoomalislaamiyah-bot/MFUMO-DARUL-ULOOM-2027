@@ -1,0 +1,2397 @@
+{
+  "settings": {
+    "madrasatName": "DARUL ULOOM AL-ISLAAMIYAH CHAMAZI VIGOA",
+    "headTeacher": "Ustadh Ahmad",
+    "phone": "+255718082460",
+    "email": "darululoomalislaamiya@gmail.com",
+    "logoDataUrl": ""
+  },
+  "session": {
+    "role": "admin",
+    "userName": "Ustadh Ahmad (Mwalimu Mkuu)",
+    "parentId": null
+  },
+  "activeTab": "dashboard",
+  "selectedDate": "2027-01-02",
+  "selectedSaturday": "2027-01-02",
+  "students": [
+    {
+      "id": "s1",
+      "regNo": "DU-2027-001",
+      "name": "SAAD NASRI PETER",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Nasri Peter",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s2",
+      "regNo": "DU-2027-002",
+      "name": "FAYSAL SULTAN MBWANA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Sultan Mbwana",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s3",
+      "regNo": "DU-2027-003",
+      "name": "RIDHWAN HASSAN SAID",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hassan Said",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s4",
+      "regNo": "DU-2027-004",
+      "name": "SEIF KHAMISI MBARUKU",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Mbaruku",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s5",
+      "regNo": "DU-2027-005",
+      "name": "HIMIDI KHAMISI MBARUKU",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Mbaruku",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s6",
+      "regNo": "DU-2027-006",
+      "name": "FAHIM KHAMISI MBWANA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Mbwana",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s7",
+      "regNo": "DU-2027-007",
+      "name": "RAHIMA MOHAMMED",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohammed",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s8",
+      "regNo": "DU-2027-008",
+      "name": "RAHMA MOHAMMED",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohammed",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s9",
+      "regNo": "DU-2027-009",
+      "name": "JUMA RAMADHANI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ramadhani",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s10",
+      "regNo": "DU-2027-010",
+      "name": "MUSLIM MOHAMED NASSORO",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Nassoro",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s11",
+      "regNo": "DU-2027-011",
+      "name": "SHAYMAA HAMADI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamadi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s12",
+      "regNo": "DU-2027-012",
+      "name": "NASRA SHOMARY DIWAMBA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Shomary Diwamba",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s13",
+      "regNo": "DU-2027-013",
+      "name": "NEEMA SAFARI GELVAS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Safari Gelvas",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s14",
+      "regNo": "DU-2027-014",
+      "name": "FARHINI IBRAHIM KHALFAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ibrahim Khalfan",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s15",
+      "regNo": "DU-2027-015",
+      "name": "AMINA MRISHO",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mrisho",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s16",
+      "regNo": "DU-2027-016",
+      "name": "DHULHIJA FADHILI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Fadhili",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s17",
+      "regNo": "DU-2027-017",
+      "name": "JASMINI ABASI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abasi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s18",
+      "regNo": "DU-2027-018",
+      "name": "RUKAIYA ILMI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ilmi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s19",
+      "regNo": "DU-2027-019",
+      "name": "AMINA ZUBERY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Zubery",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s20",
+      "regNo": "DU-2027-020",
+      "name": "DEYLA YASINI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Yasini",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s21",
+      "regNo": "DU-2027-021",
+      "name": "MOHAMED ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s22",
+      "regNo": "DU-2027-022",
+      "name": "SHARIMU KHALIDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khalidi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s23",
+      "regNo": "DU-2027-023",
+      "name": "BARAKATI MUBARAKA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mubaraka",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s24",
+      "regNo": "DU-2027-024",
+      "name": "ABDUL RAZAQ ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s25",
+      "regNo": "DU-2027-025",
+      "name": "SIMIA HAFIDHI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hafidhi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s26",
+      "regNo": "DU-2027-026",
+      "name": "SAHIMU HAFIDHI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hafidhi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s27",
+      "regNo": "DU-2027-027",
+      "name": "HAWA KALAINI JUMBE",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Kalaini Jumbe",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s28",
+      "regNo": "DU-2027-028",
+      "name": "MUNDHIR OMARY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Omary",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s29",
+      "regNo": "DU-2027-029",
+      "name": "ZAYNABU HAMADI KOMBO",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamadi Kombo",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s30",
+      "regNo": "DU-2027-030",
+      "name": "KHAIRAT MOHAMED ABAS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Abas",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s31",
+      "regNo": "DU-2027-031",
+      "name": "NOURAT FADHILI SIMBA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Fadhili Simba",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s32",
+      "regNo": "DU-2027-032",
+      "name": "NAHYA MOHAMEDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamedi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s33",
+      "regNo": "DU-2027-033",
+      "name": "HAJRA SOUDI MASESA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Soudi Masesa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s34",
+      "regNo": "DU-2027-034",
+      "name": "HAZRA SOUDI MASESA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Soudi Masesa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s35",
+      "regNo": "DU-2027-035",
+      "name": "ILHAM KHAMISI MATOLA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Matola",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s36",
+      "regNo": "DU-2027-036",
+      "name": "ILHAM AYOUB ABEID",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ayoub Abeid",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s37",
+      "regNo": "DU-2027-037",
+      "name": "MARYAMU RAMADHANI SHIKONY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ramadhani Shikony",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s38",
+      "regNo": "DU-2027-038",
+      "name": "NASRINI MOHAMED KARUMA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Karuma",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s39",
+      "regNo": "DU-2027-039",
+      "name": "FASRIYA SALUMU MGAYA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Salumu Mgaya",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s40",
+      "regNo": "DU-2027-040",
+      "name": "SAMIRA DUNIA ZOMBOKO",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Dunia Zomboko",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s41",
+      "regNo": "DU-2027-041",
+      "name": "RAHMATI NASRI PETER",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Nasri Peter",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s42",
+      "regNo": "DU-2027-042",
+      "name": "ISNINA MAKALANI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Makalani",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s43",
+      "regNo": "DU-2027-043",
+      "name": "ASMA MAKALANI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Makalani",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s44",
+      "regNo": "DU-2027-044",
+      "name": "FARHATI IBRAHIMU KHALFAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ibrahimu Khalfan",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s45",
+      "regNo": "DU-2027-045",
+      "name": "HALIMA KHAMISI FUNDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Fundi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s46",
+      "regNo": "DU-2027-046",
+      "name": "SUHAILA MOHAMED ABASI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Abasi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s47",
+      "regNo": "DU-2027-047",
+      "name": "KAUTHAR",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mzazi / Mlezi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s48",
+      "regNo": "DU-2027-048",
+      "name": "HAWLA ISSA LUKANDA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Issa Lukanda",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s49",
+      "regNo": "DU-2027-049",
+      "name": "KHAIRAT MOHAMED TULI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Tuli",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s50",
+      "regNo": "DU-2027-050",
+      "name": "LATTIFA JAFARI KHAMISI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Jafari Khamisi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s51",
+      "regNo": "DU-2027-051",
+      "name": "ABDALLAH MOHAMED ABAS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Abas",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s52",
+      "regNo": "DU-2027-052",
+      "name": "MOHAMED KARAMA ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Karama Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s53",
+      "regNo": "DU-2027-053",
+      "name": "RADHIA HUSSEIN KHALFAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hussein Khalfan",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s54",
+      "regNo": "DU-2027-054",
+      "name": "IRFANI KARAMA ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Karama Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s55",
+      "regNo": "DU-2027-055",
+      "name": "ASHFAK KARAMA ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Karama Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s56",
+      "regNo": "DU-2027-056",
+      "name": "ABDULRAHMANI HAMIDU AHMAD",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamidu Ahmad",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s57",
+      "regNo": "DU-2027-057",
+      "name": "SALEHE MWINJUMA SALEHE",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mwinjuma Salehe",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s58",
+      "regNo": "DU-2027-058",
+      "name": "ATHUMANI ABUU BAKARI OMARI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abuu Bakari Omari",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s59",
+      "regNo": "DU-2027-059",
+      "name": "ANGELO AMOS ALPHONS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Amos Alphons",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s60",
+      "regNo": "DU-2027-060",
+      "name": "MUKHTAR MOHAMED HASSAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mohamed Hassan",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s61",
+      "regNo": "DU-2027-061",
+      "name": "AHMED MUSSA NGARAMA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mussa Ngarama",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s62",
+      "regNo": "DU-2027-062",
+      "name": "LUCKNESS HAMIDU",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamidu",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s63",
+      "regNo": "DU-2027-063",
+      "name": "ABDUL KARIM ABUBAKAR OMARI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abubakar Omari",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s64",
+      "regNo": "DU-2027-064",
+      "name": "ALFA AMOS ALPHONS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Amos Alphons",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s65",
+      "regNo": "DU-2027-065",
+      "name": "ASHRAF KHAMISI MATOLA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Khamisi Matola",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s66",
+      "regNo": "DU-2027-066",
+      "name": "YUSUPH QASIMU",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Qasimu",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s67",
+      "regNo": "DU-2027-067",
+      "name": "SHALMINI JUMANNE SAIDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Jumanne Saidi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s68",
+      "regNo": "DU-2027-068",
+      "name": "FARHAN IBRAHIM ISSA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ibrahim Issa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s69",
+      "regNo": "DU-2027-069",
+      "name": "MASOUD ABDURAHMAN JUMA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdurahman Juma",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s70",
+      "regNo": "DU-2027-070",
+      "name": "SAJIDI SHOMARY DIWAMBA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Shomary Diwamba",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s71",
+      "regNo": "DU-2027-071",
+      "name": "BASHIRU ISSA SAID",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Issa Said",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s72",
+      "regNo": "DU-2027-072",
+      "name": "ISNINA MAKARANI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Makarani",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s73",
+      "regNo": "DU-2027-073",
+      "name": "SAHIM HAFIDH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hafidh",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s74",
+      "regNo": "DU-2027-074",
+      "name": "ISSA RASHIDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Rashidi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s75",
+      "regNo": "DU-2027-075",
+      "name": "JUMA OMARY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Omary",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s76",
+      "regNo": "DU-2027-076",
+      "name": "MOHAMMED ABDILLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdillah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s77",
+      "regNo": "DU-2027-077",
+      "name": "SAMIRI HAFIDH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hafidh",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s78",
+      "regNo": "DU-2027-078",
+      "name": "HASSAN ISSA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Issa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s79",
+      "regNo": "DU-2027-079",
+      "name": "HUSSEIN ISSA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Issa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s80",
+      "regNo": "DU-2027-080",
+      "name": "ASHRAFU ISMAIL",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Ismail",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s81",
+      "regNo": "DU-2027-081",
+      "name": "RAUHIYA ABDALLAH",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdallah",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s82",
+      "regNo": "DU-2027-082",
+      "name": "AMINA AKIDA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Akida",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s83",
+      "regNo": "DU-2027-083",
+      "name": "RAHEL SULAYMAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Sulayman",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s84",
+      "regNo": "DU-2027-084",
+      "name": "LUCKNES HAMIDU",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamidu",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s85",
+      "regNo": "DU-2027-085",
+      "name": "SHAYMAA HAMAD",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamad",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s86",
+      "regNo": "DU-2027-086",
+      "name": "MUHAMMED ABBAS",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abbas",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s87",
+      "regNo": "DU-2027-087",
+      "name": "NASRINI JUMA MKONGA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Juma Mkonga",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s88",
+      "regNo": "DU-2027-088",
+      "name": "SHANI JUMANNE SAIDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Jumanne Saidi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s89",
+      "regNo": "DU-2027-089",
+      "name": "IKRAM HAMZA SULEIMAN",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamza Suleiman",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s90",
+      "regNo": "DU-2027-090",
+      "name": "SABRI MWINJUMA SALEHE",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mwinjuma Salehe",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s91",
+      "regNo": "DU-2027-091",
+      "name": "ABDULLAH HAMIDU AHMAD",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Hamidu Ahmad",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s92",
+      "regNo": "DU-2027-092",
+      "name": "FAHIM ISSA SAIDI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Issa Saidi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s93",
+      "regNo": "DU-2027-093",
+      "name": "YASRI JUMA MKONGA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Juma Mkonga",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s94",
+      "regNo": "DU-2027-094",
+      "name": "JASIMU SHARIFU MBENA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Sharifu Mbena",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s95",
+      "regNo": "DU-2027-095",
+      "name": "IKBAR SULTAN MBWANA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Sultan Mbwana",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s96",
+      "regNo": "DU-2027-096",
+      "name": "NOURHAT MUHAMMED",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Muhammed",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s97",
+      "regNo": "DU-2027-097",
+      "name": "NAHID MUHAMMED",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Muhammed",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s98",
+      "regNo": "DU-2027-098",
+      "name": "ABDU RAZAQ",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mzazi / Mlezi",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s99",
+      "regNo": "DU-2027-099",
+      "name": "MANSOUR ABDURAHMAN JUMA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Abdurahman Juma",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s100",
+      "regNo": "DU-2027-100",
+      "name": "SAJAD IS HAQA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Is Haqa",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s101",
+      "regNo": "DU-2027-101",
+      "name": "RABIA OMARY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Omary",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s102",
+      "regNo": "DU-2027-102",
+      "name": "ILHAM MUSSA MGALAMA",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Mussa Mgalama",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s103",
+      "regNo": "DU-2027-103",
+      "name": "ASMAA MAKARANI",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Makarani",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    },
+    {
+      "id": "s104",
+      "regNo": "DU-2027-104",
+      "name": "SALMA OMARY",
+      "className": "Darasa la 1 (Qaida)",
+      "parentName": "Omary",
+      "parentPhone": "+255718082460",
+      "progress": "Ameingizwa kwenye orodha ya 2027",
+      "status2027": "Hai"
+    }
+  ],
+  "parentAccounts": [
+    {
+      "id": "p1",
+      "name": "Hassan Juma",
+      "phone": "0715 234 111",
+      "pin": "1111",
+      "studentRegNos": [
+        "DU-2027-001"
+      ],
+      "createdAt": "2027-01-01"
+    },
+    {
+      "id": "p2",
+      "name": "Salim Othman",
+      "phone": "0764 882 310",
+      "pin": "2222",
+      "studentRegNos": [
+        "DU-2027-002"
+      ],
+      "createdAt": "2027-01-01"
+    },
+    {
+      "id": "p3",
+      "name": "Mama Fatma Bakari",
+      "phone": "0655 901 422",
+      "pin": "3333",
+      "studentRegNos": [
+        "DU-2027-003"
+      ],
+      "createdAt": "2027-01-01"
+    }
+  ],
+  "attendance": {
+    "2027-01-02": {
+      "s1": "Yupo",
+      "s2": "Yupo",
+      "s3": "Ruhusa",
+      "s4": "Amechelewa",
+      "s5": "Yupo"
+    }
+  },
+  "saturdayFees": {
+    "2027-01-02": {
+      "s1": {
+        "paid": true,
+        "paidAt": "2027-01-02 08:15",
+        "note": "Imelipwa mapema asubuhi"
+      },
+      "s2": {
+        "paid": true,
+        "paidAt": "2027-01-02 08:40",
+        "note": "Imethibitishwa na Mwalimu"
+      },
+      "s3": {
+        "paid": false,
+        "paidAt": null,
+        "note": "Ana ruhusa — anakumbushwa kulipa Jumamosi ijayo"
+      },
+      "s4": {
+        "paid": false,
+        "paidAt": null,
+        "note": "Bado haijalipwa kwa Jumamosi hii"
+      },
+      "s5": {
+        "paid": true,
+        "paidAt": "2027-01-02 09:05",
+        "note": "Imelipwa kamili"
+      }
+    }
+  },
+  "quarterlyFees": [
+    {
+      "id": "q1",
+      "receiptNo": "RCT-2027-001",
+      "studentId": "s1",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q2",
+      "receiptNo": "RCT-2027-002",
+      "studentId": "s2",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q3",
+      "receiptNo": "RCT-2027-003",
+      "studentId": "s3",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q4",
+      "receiptNo": "RCT-2027-004",
+      "studentId": "s4",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q5",
+      "receiptNo": "RCT-2027-005",
+      "studentId": "s5",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q6",
+      "receiptNo": "RCT-2027-006",
+      "studentId": "s6",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q7",
+      "receiptNo": "RCT-2027-007",
+      "studentId": "s7",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q8",
+      "receiptNo": "RCT-2027-008",
+      "studentId": "s8",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q9",
+      "receiptNo": "RCT-2027-009",
+      "studentId": "s9",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q10",
+      "receiptNo": "RCT-2027-010",
+      "studentId": "s10",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q11",
+      "receiptNo": "RCT-2027-011",
+      "studentId": "s11",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q12",
+      "receiptNo": "RCT-2027-012",
+      "studentId": "s12",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q13",
+      "receiptNo": "RCT-2027-013",
+      "studentId": "s13",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q14",
+      "receiptNo": "RCT-2027-014",
+      "studentId": "s14",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q15",
+      "receiptNo": "RCT-2027-015",
+      "studentId": "s15",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q16",
+      "receiptNo": "RCT-2027-016",
+      "studentId": "s16",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q17",
+      "receiptNo": "RCT-2027-017",
+      "studentId": "s17",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q18",
+      "receiptNo": "RCT-2027-018",
+      "studentId": "s18",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q19",
+      "receiptNo": "RCT-2027-019",
+      "studentId": "s19",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q20",
+      "receiptNo": "RCT-2027-020",
+      "studentId": "s20",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q21",
+      "receiptNo": "RCT-2027-021",
+      "studentId": "s21",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q22",
+      "receiptNo": "RCT-2027-022",
+      "studentId": "s22",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q23",
+      "receiptNo": "RCT-2027-023",
+      "studentId": "s23",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q24",
+      "receiptNo": "RCT-2027-024",
+      "studentId": "s24",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q25",
+      "receiptNo": "RCT-2027-025",
+      "studentId": "s25",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q26",
+      "receiptNo": "RCT-2027-026",
+      "studentId": "s26",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q27",
+      "receiptNo": "RCT-2027-027",
+      "studentId": "s27",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q28",
+      "receiptNo": "RCT-2027-028",
+      "studentId": "s28",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q29",
+      "receiptNo": "RCT-2027-029",
+      "studentId": "s29",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q30",
+      "receiptNo": "RCT-2027-030",
+      "studentId": "s30",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q31",
+      "receiptNo": "RCT-2027-031",
+      "studentId": "s31",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q32",
+      "receiptNo": "RCT-2027-032",
+      "studentId": "s32",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q33",
+      "receiptNo": "RCT-2027-033",
+      "studentId": "s33",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q34",
+      "receiptNo": "RCT-2027-034",
+      "studentId": "s34",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q35",
+      "receiptNo": "RCT-2027-035",
+      "studentId": "s35",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q36",
+      "receiptNo": "RCT-2027-036",
+      "studentId": "s36",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q37",
+      "receiptNo": "RCT-2027-037",
+      "studentId": "s37",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q38",
+      "receiptNo": "RCT-2027-038",
+      "studentId": "s38",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q39",
+      "receiptNo": "RCT-2027-039",
+      "studentId": "s39",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q40",
+      "receiptNo": "RCT-2027-040",
+      "studentId": "s40",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q41",
+      "receiptNo": "RCT-2027-041",
+      "studentId": "s41",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q42",
+      "receiptNo": "RCT-2027-042",
+      "studentId": "s42",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q43",
+      "receiptNo": "RCT-2027-043",
+      "studentId": "s43",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q44",
+      "receiptNo": "RCT-2027-044",
+      "studentId": "s44",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q45",
+      "receiptNo": "RCT-2027-045",
+      "studentId": "s45",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q46",
+      "receiptNo": "RCT-2027-046",
+      "studentId": "s46",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q47",
+      "receiptNo": "RCT-2027-047",
+      "studentId": "s47",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q48",
+      "receiptNo": "RCT-2027-048",
+      "studentId": "s48",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q49",
+      "receiptNo": "RCT-2027-049",
+      "studentId": "s49",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q50",
+      "receiptNo": "RCT-2027-050",
+      "studentId": "s50",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q51",
+      "receiptNo": "RCT-2027-051",
+      "studentId": "s51",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q52",
+      "receiptNo": "RCT-2027-052",
+      "studentId": "s52",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q53",
+      "receiptNo": "RCT-2027-053",
+      "studentId": "s53",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q54",
+      "receiptNo": "RCT-2027-054",
+      "studentId": "s54",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q55",
+      "receiptNo": "RCT-2027-055",
+      "studentId": "s55",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q56",
+      "receiptNo": "RCT-2027-056",
+      "studentId": "s56",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q57",
+      "receiptNo": "RCT-2027-057",
+      "studentId": "s57",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q58",
+      "receiptNo": "RCT-2027-058",
+      "studentId": "s58",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q59",
+      "receiptNo": "RCT-2027-059",
+      "studentId": "s59",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q60",
+      "receiptNo": "RCT-2027-060",
+      "studentId": "s60",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q61",
+      "receiptNo": "RCT-2027-061",
+      "studentId": "s61",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q62",
+      "receiptNo": "RCT-2027-062",
+      "studentId": "s62",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q63",
+      "receiptNo": "RCT-2027-063",
+      "studentId": "s63",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q64",
+      "receiptNo": "RCT-2027-064",
+      "studentId": "s64",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q65",
+      "receiptNo": "RCT-2027-065",
+      "studentId": "s65",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q66",
+      "receiptNo": "RCT-2027-066",
+      "studentId": "s66",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q67",
+      "receiptNo": "RCT-2027-067",
+      "studentId": "s67",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q68",
+      "receiptNo": "RCT-2027-068",
+      "studentId": "s68",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q69",
+      "receiptNo": "RCT-2027-069",
+      "studentId": "s69",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q70",
+      "receiptNo": "RCT-2027-070",
+      "studentId": "s70",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q71",
+      "receiptNo": "RCT-2027-071",
+      "studentId": "s71",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q72",
+      "receiptNo": "RCT-2027-072",
+      "studentId": "s72",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q73",
+      "receiptNo": "RCT-2027-073",
+      "studentId": "s73",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q74",
+      "receiptNo": "RCT-2027-074",
+      "studentId": "s74",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q75",
+      "receiptNo": "RCT-2027-075",
+      "studentId": "s75",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q76",
+      "receiptNo": "RCT-2027-076",
+      "studentId": "s76",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q77",
+      "receiptNo": "RCT-2027-077",
+      "studentId": "s77",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q78",
+      "receiptNo": "RCT-2027-078",
+      "studentId": "s78",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q79",
+      "receiptNo": "RCT-2027-079",
+      "studentId": "s79",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q80",
+      "receiptNo": "RCT-2027-080",
+      "studentId": "s80",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q81",
+      "receiptNo": "RCT-2027-081",
+      "studentId": "s81",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q82",
+      "receiptNo": "RCT-2027-082",
+      "studentId": "s82",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q83",
+      "receiptNo": "RCT-2027-083",
+      "studentId": "s83",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q84",
+      "receiptNo": "RCT-2027-084",
+      "studentId": "s84",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q85",
+      "receiptNo": "RCT-2027-085",
+      "studentId": "s85",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q86",
+      "receiptNo": "RCT-2027-086",
+      "studentId": "s86",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q87",
+      "receiptNo": "RCT-2027-087",
+      "studentId": "s87",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q88",
+      "receiptNo": "RCT-2027-088",
+      "studentId": "s88",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q89",
+      "receiptNo": "RCT-2027-089",
+      "studentId": "s89",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q90",
+      "receiptNo": "RCT-2027-090",
+      "studentId": "s90",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q91",
+      "receiptNo": "RCT-2027-091",
+      "studentId": "s91",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q92",
+      "receiptNo": "RCT-2027-092",
+      "studentId": "s92",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q93",
+      "receiptNo": "RCT-2027-093",
+      "studentId": "s93",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q94",
+      "receiptNo": "RCT-2027-094",
+      "studentId": "s94",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q95",
+      "receiptNo": "RCT-2027-095",
+      "studentId": "s95",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q96",
+      "receiptNo": "RCT-2027-096",
+      "studentId": "s96",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q97",
+      "receiptNo": "RCT-2027-097",
+      "studentId": "s97",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q98",
+      "receiptNo": "RCT-2027-098",
+      "studentId": "s98",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q99",
+      "receiptNo": "RCT-2027-099",
+      "studentId": "s99",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q100",
+      "receiptNo": "RCT-2027-100",
+      "studentId": "s100",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q101",
+      "receiptNo": "RCT-2027-101",
+      "studentId": "s101",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q102",
+      "receiptNo": "RCT-2027-102",
+      "studentId": "s102",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q103",
+      "receiptNo": "RCT-2027-103",
+      "studentId": "s103",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    },
+    {
+      "id": "q104",
+      "receiptNo": "RCT-2027-104",
+      "studentId": "s104",
+      "quarter": "Robo 1 (Jan–Mar 2027)",
+      "months": 3,
+      "expected": 15000,
+      "paid": 0,
+      "date": null,
+      "method": "-"
+    }
+  ],
+  "books": [
+    {
+      "id": "b1",
+      "title": "Qaida Nooraniyah — Mwongozo 2027",
+      "category": "Qaida",
+      "level": "Darasa la 1",
+      "summary": "Msingi wa kutambua herufi za Kiarabu, harakaat, sukoon na shadda.",
+      "content": "Somo la 1: Herufi za Hijaiyah (Alif hadi Yaa).\n\nKila mwanafunzi wa Darul Uloom Al-Islaamiyah Chamazi Vigoa anapaswa kutamka herufi kwa utulivu bila kuvuta isipokuwa herufi za madda.\n\nZoezi la Nyumbani: Mzazi amsikilize mtoto akisoma safu ya kwanza mara 3 kila jioni.",
+      "fileName": "",
+      "fileUrl": ""
+    },
+    {
+      "id": "b2",
+      "title": "Adabu na Akhlaq za Mwanafunzi",
+      "category": "Adabu na Akhlaq",
+      "level": "Madarasa Yote",
+      "summary": "Heshima kwa wazazi, walimu, wenzake na utunzaji wa mazingira ya Madrasat.",
+      "content": "Mwanafunzi mwema huanza siku yake kwa Bismillah, kuwasalimia wazazi kwa tabasamu, na kuwahi darasani.\n\nHukumu ya Kuomba Ruhusa: Ukishindwa kufika Madrasat, mzazi atume ujumbe kupitia sehemu ya Kuombewa Ruhusa.",
+      "fileName": "",
+      "fileUrl": ""
+    },
+    {
+      "id": "b3",
+      "title": "Muhtasari wa Fiqh — Udhu na Swala",
+      "category": "Fiqh",
+      "level": "Darasa la 3",
+      "summary": "Nguzo na sunna za kutawadha pamoja na mpangilio sahihi wa Swala tano.",
+      "content": "Nguzo za Udhu:\n1. Nia moyoni\n2. Kuosha uso\n3. Kuosha mikono hadi viwiko\n4. Kupangusa sehemu ya kichwa\n5. Kuosha miguu hadi vifundo\n6. Mpangilio (Tartib).",
+      "fileName": "",
+      "fileUrl": ""
+    },
+    {
+      "id": "b4",
+      "title": "Kanuni za Tajweed (Juzuu Amma)",
+      "category": "Tajweed",
+      "level": "Darasa la 2",
+      "summary": "Idh-har, Idgham, Iqlab, Ikhfaa na Qalqalah kwa ufasaha.",
+      "content": "Qalqalah ni mwangwi mwepesi unaotokea katika herufi tano: Qaf, Taa, Baa, Jiim, Daal (ق ط ب ج د) zinapokuwa na sukoon.",
+      "fileName": "",
+      "fileUrl": ""
+    }
+  ],
+  "photos": [
+    {
+      "id": "ph1",
+      "title": "Mashindano ya Hifdh — Robo ya 1",
+      "className": "Darasa la 2 (Juzuu Amma)",
+      "studentRegNo": "DU-2027-002",
+      "date": "2027-01-02",
+      "caption": "Wanafunzi wakijiandaa kwa usomaji mzuri Chamazi Vigoa.",
+      "color": "#0B1F3A",
+      "imageUrl": ""
+    },
+    {
+      "id": "ph2",
+      "title": "Darasa la Qaida Asubuhi",
+      "className": "Darasa la 1 (Qaida)",
+      "studentRegNo": "DU-2027-001",
+      "date": "2027-01-02",
+      "caption": "Mafunzo ya herufi za mwanzo kwa vitendo.",
+      "color": "#0F294A",
+      "imageUrl": ""
+    },
+    {
+      "id": "ph3",
+      "title": "Kikao cha Adabu na Mawaidha",
+      "className": "Darasa la 3 (Fiqh & Adabu)",
+      "studentRegNo": "DU-2027-003",
+      "date": "2027-01-02",
+      "caption": "Mawaidha ya malezi bora ya kiislamu kwa mwaka 2027.",
+      "color": "#1D4173",
+      "imageUrl": ""
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "lr1",
+      "studentId": "s3",
+      "date": "2027-01-02",
+      "reason": "Matibabu ya hospitali asubuhi",
+      "notes": "Mzazi ameomba ruhusa ya kipimo cha kliniki.",
+      "status": "Imekubaliwa",
+      "createdAt": "2027-01-01 19:20"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Ufunguzi Rasmi wa Masomo 2027",
+      "pinned": true,
+      "date": "2027-01-01",
+      "body": "Assalamu Alaikum wazazi wote wa Darul Uloom Al-Islaamiyah Chamazi Vigoa. Masomo ya mwaka 2027 yameanza rasmi. Tunaomba ushirikiano wenu katika ada za Jumamosi na ada ya robo mwaka (TZS 15,000)."
+    },
+    {
+      "id": "a2",
+      "title": "Maelekezo ya Ada za Miezi Mitatu (TZS 15,000)",
+      "pinned": false,
+      "date": "2027-01-01",
+      "body": "Ada ya mwezi ni TZS 5,000, na malipo hufanyika kwa awamu ya miezi mitatu (TZS 15,000). Risiti hutolewa mara baada ya uthibitisho."
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb1",
+      "parentName": "Hassan Juma",
+      "studentRegNo": "DU-2027-001",
+      "message": "Asante sana Ustadh kwa kumfuatilia Amina. Tutaendelea kumsikiliza nyumbani.",
+      "date": "2027-01-02"
+    }
+  ],
+  "auditLog": [
+    {
+      "time": "2026-12-31 23:09",
+      "actor": "Ustadh Ahmad (Mwalimu Mkuu)",
+      "action": "Ameingia kama Msimamizi / Mwalimu"
+    },
+    {
+      "time": "2027-01-01 08:00",
+      "actor": "Mfumo",
+      "action": "Uanzishaji wa kumbukumbu za mwaka 2027"
+    }
+  ]
+}
